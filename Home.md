@@ -1,1 +1,10 @@
-Welcome to the TechWiki wiki!
+# Tech Wiki
+## A Wiki on all things infosec and DFIR by Caitlin M Allen
+
+Browse to different sections of the Wiki by using the sidebar or the links below
+
+[Enterprise & Network Security Controls](https://github.com/caitlinmallen/TechWiki/wiki/Enterprise-&-Network-Security-Controls)\
+[Linux Forensics](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Forensics)\
+[Network Design](https://github.com/caitlinmallen/TechWiki/wiki/Network-Design)\
+[Penetration Testing & Ethical Hacking](https://github.com/caitlinmallen/TechWiki/wiki/Penetration-Testing-&-Ethical-Hacking)\
+[Linux Command Cheat Sheet](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet)
