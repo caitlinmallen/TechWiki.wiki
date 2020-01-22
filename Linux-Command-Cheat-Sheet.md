@@ -1,4 +1,12 @@
-# Linux Command Cheat Sheet 
+# Linux Command Cheat Sheet
+	          \     .--.
+		   \   |o_o |
+		       |:_/ |
+		      //   \ \
+		     (|     | )
+		    /'\_   _/`\
+		    \___)=(___/
+ 
 
 ### Network Commands
 
