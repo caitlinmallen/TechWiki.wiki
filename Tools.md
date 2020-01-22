@@ -13,7 +13,8 @@ Other flags to know:\
 -e - Use this DNS server\
 -p - Port scan and check for takeovers\
 -l - Limit number of results/amount of results displayed\ 
--h - Use SHODAN database
+-h - Use SHODAN database\
+Note: Kali 2019.4 will not run The Harvester if the command is typed as "theharvester" or "Theharvester", it only runs if you type it as "theHarvester" 
 ### DNSrecon
 Performs recon on DNS records by checking for information on DNS servers, IP ranges, configured zones\
 Standrd syntax is as follows:\
