@@ -32,3 +32,5 @@ In this style of reconnaissance, the pen tester should not make any contact with
     * Using search engines to find information is extremely effective
     * [Google Dorking](https://www.exploit-db.com/google-hacking-database) finds security holes in configurations and codes that websites use
     * Googling names of targets or people with file names, sites, and specific words can yield amazing results
+  * The tools page! 
+    * Click [here](https://github.com/caitlinmallen/TechWiki/wiki/Tools) to be brought to the tools page! Scroll for Passive Reconnaissance tools
