@@ -1,0 +1,37 @@
+# Cisco IOS & Commands
+**What is Cisco IOS?**
+* Cisco Internetworking Operating System
+* Now used on most Cisco switches and routers
+  * Some Cisco security appliances use a Linux-derived OS instead of Ciscso IOS\
+
+**Cisco IOS Config File**
+Cisco IOS configurations are thought of as one big file
+* When entering a configuration command, you are essentially editing the file by adding, removing, or editing lines
+* Essentially two versions of the configuration file
+  * Starup-config 
+    * Last version of what was saved. If the router/switch is restarted, these configurations would still load. 
+  * Running-config
+    * Stored in memory and is not saved after power down. 
+    * To save running-config permanently there are two options:
+      * copy running-config startup-config 
+      * copy run start\
+
+**CIOS Command Modes**
+There are different "levels" of command and configuration options
+* User EXEC Mode
+  * Basic monitoring and status commands
+  * Would see 'Router>' displayed
+* Privileged EXEC Mode
+  * Admin/root access
+  * Would see 'Router>#' displayed
+* Global Config Mode
+  * Device-wide configuration settings
+  * Would see 'Router(config)#' displayed
+* Interface Config Mode
+  * Configure interface settings
+  * Would see 'Router(config-if)#' displayed\
+
+**Cisco IOS Helpful Tips**
+* Up arrow displays last entered commands
+* Type '?' in current mode to see all options you can type or complete an existing command
+* TAB autocompletes 
