@@ -50,7 +50,7 @@ _Ex. Switch cost is affected by the size of memory required for the switch table
   * Maintenance
   * Teardown
 ### Connectionless Datagram Forwarding
-10.3 Connectionless Datagram Forwarding
+**Connectionless Datagram Forwarding**
 No setup is needed to make a connection and routers do not have information concerning the end-to-end connections
 * Packets forwarded using the destination host IP address
   * Packets with the same source make take different paths and arrive not in original order
