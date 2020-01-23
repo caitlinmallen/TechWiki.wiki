@@ -69,7 +69,7 @@ No setup is needed to make a connection and routers do not have information conc
   * Small office and home routers (SOHO) handle NAPT
 * Private IPs are blocked by ISP routers but hosts behind a NAPT router can use them
   * They can perform address translation that enables the public address to share 
-* Private IP Ranges
+* Private IP Ranges\
 **Classless Inter-Domain Routing**
 * Shortage of Class A and B has meant most people use Class C
   * Routing table slowed down by useless entries
