@@ -28,3 +28,13 @@ Located [here](https://sitereport.netcraft.com/), this is a powerful data mining
 Metagoofil extracts public metadata from documents through a Google search. It is also able to download to any directory or file the results.This tool also wil wait 30 seconds between each search.\
 Standard syntax is as follows:\
 metagoofil -d [domain name] -t [file types to download - pdf, doc,docx,ppt,pptx,xml are all common] -l [Limit on search results] -n [File download limit] -o [Specified directory that exists or is created to save files to] -f [File to save results to]
+## Active Reconnaissance 
+### NMAP
+Used for host and service discovery on a network or host. NMAP sends packets to networks or hosts and analyzes responses to determine:\
+  * Active hosts on a network
+  * Listening ports
+  * What service is being ran on each port
+  * Operating systems
+  * User credentials\
+Standard syntax is as follows:\
+nmap -[scan options] [IP address,domain,or range] 
