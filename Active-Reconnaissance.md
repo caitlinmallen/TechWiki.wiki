@@ -34,11 +34,11 @@
 ### TCP/UDP Scanning
 * If ICMP is blocked - Use it
   * Attempt to connect to systems using TCP and UDP to see if they respond
-*Use NMAP
+* Use NMAP
   * Pros:
-    *More reliable and less noisy if you target specific well known TCP/UDP ports
+    * More reliable and less noisy if you target specific well known TCP/UDP ports
   * Cons:
-    *Slow, especially if testing many ports
+    * Slow, especially if testing many ports
 ### NMAP
 * King of scanners according to “Hacking with Kali”
 * Can determine
@@ -154,7 +154,7 @@
 ### NMAP Timing Options
 * Anomaly-based Firewalls/IPs can block IP addresses if they are exceeding thresholds
   * May require more patient scans\
-**Category      Time between packets **
+**Category      Time between packets **\
 TO - Paranoid   5 minutes\
 T1 - Sneaky     15 seconds\
 T2 - Polite     1 second\
