@@ -1,3 +1,4 @@
+# Linux Disk Partitions
 **Linux actively encourages users to partition their disks.** If a user does not want to feature many partitions, Linux will at least encourage a /root and swap memory partition for the user. Linux devices can have many partitions, and understanding how partitions work is important in Linux forensics. 
 
 ### Partition Names
