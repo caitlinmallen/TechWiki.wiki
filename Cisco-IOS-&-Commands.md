@@ -2,7 +2,7 @@
 **What is Cisco IOS?**
 * Cisco Internetworking Operating System
 * Now used on most Cisco switches and routers
-  * Some Cisco security appliances use a Linux-derived OS instead of Ciscso IOS\
+  * Some Cisco security appliances use a Linux-derived OS instead of Ciscso IOS
 
 **Cisco IOS Config File**
 Cisco IOS configurations are thought of as one big file
