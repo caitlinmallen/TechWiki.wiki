@@ -37,5 +37,5 @@ Used for host and service discovery on a network or host. NMAP sends packets to 
   * Operating systems
   * User credentials\
 Standard syntax is as follows:\
-_nmap -[scan options] [IP address,domain,or range]\_ 
+_nmap -[scan options] [IP address,domain,or range]_\
 Refer to [The Active Recon notes on NMAP](https://github.com/caitlinmallen/TechWiki/wiki/Active-Reconnaissance#nmap) for more information on syntax
