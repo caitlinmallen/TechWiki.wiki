@@ -7,7 +7,7 @@
   * Works across routers or through BOOTP relay agents to give proper IPs
 ### DHCP Protocol
 * How correspondence between a host and DHCP server happens
-  1. Host broadcasts a DHCP DISCOVER message from port 68 (Client port) to the server's port 67 (Server port)
+  1. Host broadcasts a DHCP DISCOVER message from port 68 (Client port) to the server's port 67 (Server port), the destination IP is 255.255.255.255, the broadcast address, the source IP will be 0.0.0.0
   2. Router knows the IP of the DHCP server and forwards the message to the server
   3. DHCP server responds with a DHCP OFFER message and sends it back to the client port. The IP address is called _yiaddr_ which is short for your (offered) IP address
   4. The client formally requests the IP address by sending a DHCP REQUEST 
