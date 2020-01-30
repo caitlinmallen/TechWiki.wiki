@@ -4,7 +4,7 @@
 * Now used on most Cisco switches and routers
   * Some Cisco security appliances use a Linux-derived OS instead of Ciscso IOS
 
-**Cisco IOS Config File**
+**Cisco IOS Config File**\
 Cisco IOS configurations are thought of as one big file
 * When entering a configuration command, you are essentially editing the file by adding, removing, or editing lines
 * Essentially two versions of the configuration file
