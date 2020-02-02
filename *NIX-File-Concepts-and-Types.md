@@ -50,7 +50,7 @@ The chmod command is an important command in changing file permissions, it is ab
     * Execute - x = 1
     * Write - w = 2
     * Read - r = 4
-  *Changing permissions keys: 
+  * Changing permissions keys: 
     * Users - u
     * Groups - g 
     * Others - o
