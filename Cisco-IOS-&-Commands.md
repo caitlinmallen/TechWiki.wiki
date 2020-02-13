@@ -40,7 +40,19 @@ There are different "levels" of command and configuration options
 * TAB autocompletes 
 
 ## Configuring Different Settings
-* NAT
+* [NAT](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#nat)
+* 
+### Configuring Switchports
+* Access Ports
+* configure - terminal 
+  * (configure-if)#interface [port_name-number]
+  * (configure-if)#switchport mode access
+  * (configure-if)#switchport access vlan [vlan-id#]
+* Trunk Ports
+  * configure - terminal 
+  * (configure-if)#interface [port_name-number]
+  * (configure-if)#switchport mode trunk
+  * (configure-if)#switchport trunk allowed vlan [vlan-range]
 ### NAT
 * Multi Step Process
 1. Define the inside and outside interfaces 
