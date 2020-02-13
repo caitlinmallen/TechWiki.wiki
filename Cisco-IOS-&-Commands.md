@@ -35,3 +35,5 @@ There are different "levels" of command and configuration options
 * Up arrow displays last entered commands
 * Type '?' in current mode to see all options you can type or complete an existing command
 * TAB autocompletes 
+
+## Configuring Different Settings
