@@ -3,16 +3,16 @@ Click to jump down to a certain section
 * [General Rules](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#general-rules)
 * [Setting Hostname](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#setting-hostname)
 * [Configuring Interfaces](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#configuring-interfaces)
-* Setting an Address/Gateway/DNS
-* Configuring NAT
-* DNS Forwarding
-* Turn on Logging
-* Setting Timezone
-* Create and Link Firewall Zones
-* Create a Firewall
-* Assign Firewall to Interface
-* Configure Rules
-* Port Forwarding
+* [Setting an Address/Gateway/DNS](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#setting-an-addressgatewaydns)
+* [Configuring NAT](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#configuring-nat)
+* [DNS Forwarding](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#dns-forwarding)
+* [Turn On Logging](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#turn-on-logging)
+* [Setting Timezone](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#setting-timezone)
+* [Create and Link Firewall Zones](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#create-and-link-firewall-zones)
+* [Create a Firewall](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#create-a-firewall)
+* [Assign Firewall to Interface](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#assign-firewall-to-interface)
+* [Configure Rules](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#configure-rules)
+* [Port Forwarding](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#port-forwarding)
 
 ## General Rules
 To save changes use: 
