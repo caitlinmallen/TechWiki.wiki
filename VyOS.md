@@ -9,7 +9,7 @@ Click to jump down to a certain section
 * [Turn On Logging](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#turn-on-logging)
 * [Setting Timezone](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#setting-timezone)
 * [Create and Link Firewall Zones](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#create-and-link-firewall-zones)
-* [Create a Firewall](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#create-a-firewall)
+* [Create a Firewall](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#create-firewall)
 * [Assign Firewall to Interface](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#assign-firewall-to-interface)
 * [Configure Rules](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#configure-rules)
 * [Port Forwarding](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#port-forwarding)
