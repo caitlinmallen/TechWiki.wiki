@@ -41,7 +41,8 @@ There are different "levels" of command and configuration options
 
 ## Configuring Different Settings
 * [NAT](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#nat)
-* 
+* [Configuring Switchports](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#configuring-switchports)
+* [DHCP](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#dhcp)
 ### Configuring Switchports
 * Access Ports
 * configure - terminal 
@@ -53,6 +54,11 @@ There are different "levels" of command and configuration options
   * (configure-if)#interface [port_name-number]
   * (configure-if)#switchport mode trunk
   * (configure-if)#switchport trunk allowed vlan [vlan-range]
+### DHCP
+* ip helper-address is important to remember 
+* When assigning the IP helper address, use the eth0 interface IP of the DHCP server, that is the server address
+*(config)# interface vlan [vlan_id#]
+*(config-if)# ip helper-address [DHCPServer_Address]
 ### NAT
 * Multi Step Process
 1. Define the inside and outside interfaces 
