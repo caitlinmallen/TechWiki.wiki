@@ -40,3 +40,13 @@ There are different "levels" of command and configuration options
 * TAB autocompletes 
 
 ## Configuring Different Settings
+* NAT
+### NAT
+* Multi Step Process
+1. Define the inside and outside interfaces 
+  * Inside is the interface connected to the private address, outside connected to the public address
+  * #interface serial 0/0/0
+  * (config-if)# ip nat outside
+2. Set NAT Rules
+  * Static Mappings
+  * PAT/Dynamic pool assignments
