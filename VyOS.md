@@ -1,8 +1,8 @@
 # VyOS
 Click to jump down to a certain section 
-* General Rules
-* Setting Hostname
-* Configuring Interfaces
+* [General Rules](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#general-rules)
+* [Setting Hostname](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#setting-hostname)
+* [Configuring Interfaces](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#configuring-interfaces)
 * Setting an Address/Gateway/DNS
 * Configuring NAT
 * DNS Forwarding
