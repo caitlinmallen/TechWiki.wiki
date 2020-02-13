@@ -1,4 +1,7 @@
 # Cisco IOS & Commands
+[Configuring Different Settings](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#configuring-different-settings)\
+[About Cisco](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#about-cisco)
+## About Cisco 
 **What is Cisco IOS?**
 * Cisco Internetworking Operating System
 * Now used on most Cisco switches and routers
