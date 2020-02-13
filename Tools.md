@@ -39,3 +39,35 @@ Used for host and service discovery on a network or host. NMAP sends packets to 
 Standard syntax is as follows:\
 _nmap -[scan options] [IP address,domain,or range]_\
 Refer to [The Active Recon notes on NMAP](https://github.com/caitlinmallen/TechWiki/wiki/Active-Reconnaissance#nmap) for more information on syntax
+
+## Vulnerability Assessment 
+### NMAP Scripts
+Scripts written in Lua that support additional probing using the NSE - NMAP Scripting Engine 
+* .nse files
+* Kali comes with over 500 NMAP Scripts pre-installed
+* Different categories 
+  * Network Discovery 
+  * Version Detection 
+  * Vulnerability Discovery 
+  * Backdoor Discovery
+* Script syntax is as follows: 
+nmap --script[scan, ex. script=http-malware-host or script aftp,path-vuln] target
+### OpenVAS
+Open Vulnerability Assessment System is a framework for several services and tools that do scanning and vulnerability management. 
+* Utilizes 47,000+ Network Vulnerability Test (NVTs)
+  * Written in NASL (Nesssus Attack Scripting Language)
+  * Regularly written for new vulnerabilities 
+* Set-up: 
+  * Host-Only VM 
+  * CLI: openvas-start
+  * Confirm it is running with netstat -nltp to see openvasd, openvasmd, and gsad are running 
+  * Open Iceweasel and connect to 127.0.0.1/gsad_port
+  * Login with admin and password from the file on VM desktop
+* Using OpenVAS
+  * Configuration -> Targets 
+    * Create target entries 
+      * Name, Manual, IP, and select useful ports 
+  * Configuration -> Scan Configs 
+    * Review 
+  * Tasks -> Add New Task 
+   * Name, targets, scan config, save and run 
