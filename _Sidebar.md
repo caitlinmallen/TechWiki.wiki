@@ -18,6 +18,8 @@
   * [Linux Boot Process](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Boot-Process)
   * [Linux Disk Partitions](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Disk-Partitions)
   * [TSURUGI Linux](https://github.com/caitlinmallen/TechWiki/wiki/TSURUGI-Linux)
+</details>
+
 <details>
 <summary>
 [Network Design](https://github.com/caitlinmallen/TechWiki/wiki/Network-Design)
@@ -30,6 +32,7 @@
   * [Hierarchical Network Model](https://github.com/caitlinmallen/TechWiki/wiki/Hierarchial-Network-Model)
   * [Cisco IOS & Commands](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands)
   * [Packet Tracer](https://github.com/caitlinmallen/TechWiki/wiki/Packet-Tracer)
+</details>
 <details>
 <summary>
 [Penetration Testing & Ethical Hacking](https://github.com/caitlinmallen/TechWiki/wiki/Penetration-Testing-&-Ethical-Hacking)
@@ -38,4 +41,5 @@
   * [Active Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Active-Reconnaissance)
   * [Exploitation Phase](https://github.com/caitlinmallen/TechWiki/wiki/Exploitation-Phase)
   * [Tools](https://github.com/caitlinmallen/TechWiki/wiki/Tools)
+</details>
 * [Linux Command Cheat Sheet](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet)
