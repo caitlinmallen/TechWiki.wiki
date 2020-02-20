@@ -1,10 +1,17 @@
 # Menu
-* [Enterprise & Network Security Controls](https://github.com/caitlinmallen/TechWiki/wiki/Enterprise-&-Network-Security-Controls)
+<details>
+<summary>
+[Enterprise & Network Security Controls](https://github.com/caitlinmallen/TechWiki/wiki/Enterprise-&-Network-Security-Controls)
+</summary>
   * [What are Network and Security Controls? ](https://github.com/caitlinmallen/TechWiki/wiki/What-are-Network-&-Security-Controls%3F)
   * [Logging](https://github.com/caitlinmallen/TechWiki/wiki/Logging)
   * [Splunk - Free Training](https://github.com/caitlinmallen/TechWiki/wiki/Splunk-Training-Notes)
   * [VyOS](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#vyos)
+<details>
+<summary>
 * [Linux Forensics](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Forensics)
+</summary>
+
   * [Linux Command Cheat Sheet](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet)
   * [*nix File Concepts & Types](https://github.com/caitlinmallen/TechWiki/wiki/*NIX-File-Concepts-and-Types)
   * [Linux Boot Process](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Boot-Process)
