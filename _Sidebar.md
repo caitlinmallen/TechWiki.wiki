@@ -17,7 +17,10 @@
   * [Linux Boot Process](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Boot-Process)
   * [Linux Disk Partitions](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Disk-Partitions)
   * [TSURUGI Linux](https://github.com/caitlinmallen/TechWiki/wiki/TSURUGI-Linux)
-* [Network Design](https://github.com/caitlinmallen/TechWiki/wiki/Network-Design)
+<details>
+<summary>
+[Network Design](https://github.com/caitlinmallen/TechWiki/wiki/Network-Design)
+</summary>
   * [The Network Layer](https://github.com/caitlinmallen/TechWiki/wiki/The-Network-Layer)
   * [VLANs](https://github.com/caitlinmallen/TechWiki/wiki/VLANs)
   * [DHCP](https://github.com/caitlinmallen/TechWiki/wiki/DHCP)
@@ -26,7 +29,10 @@
   * [Hierarchical Network Model](https://github.com/caitlinmallen/TechWiki/wiki/Hierarchial-Network-Model)
   * [Cisco IOS & Commands](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands)
   * [Packet Tracer](https://github.com/caitlinmallen/TechWiki/wiki/Packet-Tracer)
-* [Penetration Testing & Ethical Hacking](https://github.com/caitlinmallen/TechWiki/wiki/Penetration-Testing-&-Ethical-Hacking)
+<details>
+<summary>
+[Penetration Testing & Ethical Hacking](https://github.com/caitlinmallen/TechWiki/wiki/Penetration-Testing-&-Ethical-Hacking)
+</summary>
   * [Passive Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Passive-Reconnaissance)
   * [Active Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Active-Reconnaissance)
   * [Exploitation Phase](https://github.com/caitlinmallen/TechWiki/wiki/Exploitation-Phase)
