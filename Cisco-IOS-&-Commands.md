@@ -61,10 +61,34 @@ There are different "levels" of command and configuration options
 *(config-if)# ip helper-address [DHCPServer_Address]
 ### NAT
 * Multi Step Process
+* Routing needs to be configured before NAT can be configured
+  * enable 
+  * configure terminal
+  * hostname [Hostname]
+  * interface [interface being chosen, ex. fastEthernet 0/0]
+  * ip adress [interface gateway address, ex. 30.0.0.1] [netmask, ex. 255.0.0.0]
+  * no shutdown
+  * exit 
 1. Define the inside and outside interfaces 
   * Inside is the interface connected to the private address, outside connected to the public address
+  * interface fastEthernet 0/0
+  * ip nat inside 
+  * exit
   * #interface serial 0/0/0
   * (config-if)# ip nat outside
+  * exit
 2. Set NAT Rules
   * Static Mappings
-  * PAT/Dynamic pool assignments
+  * ip nat inside source static [private ip] [public ip]  
+  * interfaces [inside interface]
+  * exit
+  * interface [outside interface]
+  * ip nat outside 
+  * exit
+  * exit
+3. For PAT
+  * ip nat pool [pool name] [pool address] [pool address] netmask [netmask] 
+  * access-list [ACL ID] permit [source address] [netmask] 
+  * ip nat inside source list [ACL ID] pool [pool name] overload 
+  * exit 
+  * show ip nat translations 
