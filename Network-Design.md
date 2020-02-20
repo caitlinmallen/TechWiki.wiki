@@ -6,4 +6,5 @@ Having everything grouped by topic over lab is easier for me.\
 [NAT](https://github.com/caitlinmallen/TechWiki/wiki/NAT)\
 [DNS](https://github.com/caitlinmallen/TechWiki/wiki/DNS)\
 [Hirearchial Network Model](https://github.com/caitlinmallen/TechWiki/wiki/Hierarchial-Network-Model)\
-[Cisco IOS & Commands](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands)
+[Cisco IOS & Commands](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands)\
+[Packet Tracer](https://github.com/caitlinmallen/TechWiki/wiki/Packet-Tracer)
