@@ -20,7 +20,6 @@
    [Linux Disk Partitions](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Disk-Partitions)\
    [TSURUGI Linux](https://github.com/caitlinmallen/TechWiki/wiki/TSURUGI-Linux)
 </details>
-
 <details>
 <summary>
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Network-Design>Network Design</a>
