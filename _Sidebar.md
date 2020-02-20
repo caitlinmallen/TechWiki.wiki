@@ -25,23 +25,23 @@
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Network-Design>Network Design</a>
 </summary>
 
-  [The Network Layer](https://github.com/caitlinmallen/TechWiki/wiki/The-Network-Layer)\
-  [VLANs](https://github.com/caitlinmallen/TechWiki/wiki/VLANs)\
-  [DHCP](https://github.com/caitlinmallen/TechWiki/wiki/DHCP)\
-  [NAT](https://github.com/caitlinmallen/TechWiki/wiki/NAT)\
-  [DNS](https://github.com/caitlinmallen/TechWiki/wiki/DNS)\
-  [Hierarchical Network Model](https://github.com/caitlinmallen/TechWiki/wiki/Hierarchial-Network-Model)\
-  [Cisco IOS & Commands](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands)\
-  [Packet Tracer](https://github.com/caitlinmallen/TechWiki/wiki/Packet-Tracer)
+ [The Network Layer](https://github.com/caitlinmallen/TechWiki/wiki/The-Network-Layer)\
+ [VLANs](https://github.com/caitlinmallen/TechWiki/wiki/VLANs)\
+ [DHCP](https://github.com/caitlinmallen/TechWiki/wiki/DHCP)\
+[NAT](https://github.com/caitlinmallen/TechWiki/wiki/NAT)\
+[DNS](https://github.com/caitlinmallen/TechWiki/wiki/DNS)\
+[Hierarchical Network Model](https://github.com/caitlinmallen/TechWiki/wiki/Hierarchial-Network-Model)\
+[Cisco IOS & Commands](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands)\
+[Packet Tracer](https://github.com/caitlinmallen/TechWiki/wiki/Packet-Tracer)
 </details>
 <details>
 <summary>
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Penetration-Testing-&-Ethical-Hacking>Penetration Testing & Ethical Hacking</a>
 </summary>
 
-  [Passive Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Passive-Reconnaissance)\
-  [Active Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Active-Reconnaissance)\
-  [Exploitation Phase](https://github.com/caitlinmallen/TechWiki/wiki/Exploitation-Phase)\
-  [Tools](https://github.com/caitlinmallen/TechWiki/wiki/Tools)
+[Passive Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Passive-Reconnaissance)\
+[Active Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Active-Reconnaissance)\
+[Exploitation Phase](https://github.com/caitlinmallen/TechWiki/wiki/Exploitation-Phase)\
+[Tools](https://github.com/caitlinmallen/TechWiki/wiki/Tools)
 </details>
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet">Linux Command Cheat Sheet</a>
