@@ -1,7 +1,7 @@
 # Menu
 <details>
 <summary>
-[Enterprise & Network Security Controls](https://github.com/caitlinmallen/TechWiki/wiki/Enterprise-&-Network-Security-Controls)
+<a href="https://github.com/caitlinmallen/TechWiki/wiki/Enterprise-&-Network-Security-Controls">Enterprise & Network Security Controls</a>
 </summary>
 
    [What are Network and Security Controls? ](https://github.com/caitlinmallen/TechWiki/wiki/What-are-Network-&-Security-Controls%3F)\
