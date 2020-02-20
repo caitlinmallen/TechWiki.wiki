@@ -11,7 +11,7 @@
 </details>
 <details>
 <summary>
- [Linux Forensics](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Forensics)
+<a href="https://github.com/caitlinmallen/TechWiki/wiki/Linux-Forensics">Linux Forensics</a>
 </summary>
 
    [Linux Command Cheat Sheet](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet)\
@@ -23,7 +23,7 @@
 
 <details>
 <summary>
-[Network Design](https://github.com/caitlinmallen/TechWiki/wiki/Network-Design)
+<a href="https://github.com/caitlinmallen/TechWiki/wiki/Network-Design>Network Design</a>
 </summary>
 
    [The Network Layer](https://github.com/caitlinmallen/TechWiki/wiki/The-Network-Layer)\
