@@ -43,6 +43,6 @@
    [Passive Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Passive-Reconnaissance)\
    [Active Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Active-Reconnaissance)\
    [Exploitation Phase](https://github.com/caitlinmallen/TechWiki/wiki/Exploitation-Phase)\
-   [Tools](https://github.com/caitlinmallen/TechWiki/wiki/Tools)\
+   [Tools](https://github.com/caitlinmallen/TechWiki/wiki/Tools)
 </details>
  [Linux Command Cheat Sheet](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet)
