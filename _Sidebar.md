@@ -20,4 +20,8 @@
   * [Cisco IOS & Commands](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands)
   * [Packet Tracer](https://github.com/caitlinmallen/TechWiki/wiki/Packet-Tracer)
 * [Penetration Testing & Ethical Hacking](https://github.com/caitlinmallen/TechWiki/wiki/Penetration-Testing-&-Ethical-Hacking)
+  * [Passive Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Passive-Reconnaissance)
+  * [Active Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Active-Reconnaissance)
+  * [Exploitation Phase](https://github.com/caitlinmallen/TechWiki/wiki/Exploitation-Phase)
+  * [Tools](https://github.com/caitlinmallen/TechWiki/wiki/Tools)
 * [Linux Command Cheat Sheet](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet)
