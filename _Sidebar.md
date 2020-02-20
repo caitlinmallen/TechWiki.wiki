@@ -3,11 +3,11 @@
 <summary>
 [Enterprise & Network Security Controls](https://github.com/caitlinmallen/TechWiki/wiki/Enterprise-&-Network-Security-Controls)
 </summary>
-</details>
   * [What are Network and Security Controls? ](https://github.com/caitlinmallen/TechWiki/wiki/What-are-Network-&-Security-Controls%3F)
   * [Logging](https://github.com/caitlinmallen/TechWiki/wiki/Logging)
   * [Splunk - Free Training](https://github.com/caitlinmallen/TechWiki/wiki/Splunk-Training-Notes)
   * [VyOS](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#vyos)
+</details>
 <details>
 <summary>
 * [Linux Forensics](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Forensics)
