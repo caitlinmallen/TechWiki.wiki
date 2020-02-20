@@ -71,3 +71,9 @@ Open Vulnerability Assessment System is a framework for several services and too
     * Review 
   * Tasks -> Add New Task 
    * Name, targets, scan config, save and run 
+## Exploitation 
+### CEWL
+### Rsmangler
+### Hydra
+### Medusa
+### Ncrack
