@@ -1,3 +1,5 @@
+For Adam Goldstein: Information on how to do configurations is in the Cisco IOS and Commands page, each lab is it's own section.\
+Having everything grouped by topic over lab is easier for me.\
 [The Network Layer](https://github.com/caitlinmallen/TechWiki/wiki/The-Network-Layer)\
 [VLANs](https://github.com/caitlinmallen/TechWiki/wiki/VLANs)\
 [DHCP](https://github.com/caitlinmallen/TechWiki/wiki/DHCP)\
