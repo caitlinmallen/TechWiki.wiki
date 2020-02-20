@@ -4,9 +4,9 @@
 [Enterprise & Network Security Controls](https://github.com/caitlinmallen/TechWiki/wiki/Enterprise-&-Network-Security-Controls)
 </summary>
 
-   [What are Network and Security Controls? ](https://github.com/caitlinmallen/TechWiki/wiki/What-are-Network-&-Security-Controls%3F)
-   [Logging](https://github.com/caitlinmallen/TechWiki/wiki/Logging)
-   [Splunk - Free Training](https://github.com/caitlinmallen/TechWiki/wiki/Splunk-Training-Notes)
+   [What are Network and Security Controls? ](https://github.com/caitlinmallen/TechWiki/wiki/What-are-Network-&-Security-Controls%3F)\
+   [Logging](https://github.com/caitlinmallen/TechWiki/wiki/Logging)\
+   [Splunk - Free Training](https://github.com/caitlinmallen/TechWiki/wiki/Splunk-Training-Notes)\
    [VyOS](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#vyos)
 </details>
 <details>
@@ -14,33 +14,35 @@
  [Linux Forensics](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Forensics)
 </summary>
 
-   [Linux Command Cheat Sheet](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet)
-   [*nix File Concepts & Types](https://github.com/caitlinmallen/TechWiki/wiki/*NIX-File-Concepts-and-Types)
-   [Linux Boot Process](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Boot-Process)
-   [Linux Disk Partitions](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Disk-Partitions)
-   [TSURUGI Linux](https://github.com/caitlinmallen/TechWiki/wiki/TSURUGI-Linux)
+   [Linux Command Cheat Sheet](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet)\
+   [*nix File Concepts & Types](https://github.com/caitlinmallen/TechWiki/wiki/*NIX-File-Concepts-and-Types)\
+   [Linux Boot Process](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Boot-Process)\
+   [Linux Disk Partitions](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Disk-Partitions)\
+   [TSURUGI Linux](https://github.com/caitlinmallen/TechWiki/wiki/TSURUGI-Linux)\
 </details>
 
 <details>
 <summary>
 [Network Design](https://github.com/caitlinmallen/TechWiki/wiki/Network-Design)
 </summary>
-   [The Network Layer](https://github.com/caitlinmallen/TechWiki/wiki/The-Network-Layer)
-   [VLANs](https://github.com/caitlinmallen/TechWiki/wiki/VLANs)
-   [DHCP](https://github.com/caitlinmallen/TechWiki/wiki/DHCP)
-   [NAT](https://github.com/caitlinmallen/TechWiki/wiki/NAT)
-   [DNS](https://github.com/caitlinmallen/TechWiki/wiki/DNS)
-   [Hierarchical Network Model](https://github.com/caitlinmallen/TechWiki/wiki/Hierarchial-Network-Model)
-   [Cisco IOS & Commands](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands)
+
+   [The Network Layer](https://github.com/caitlinmallen/TechWiki/wiki/The-Network-Layer)\
+   [VLANs](https://github.com/caitlinmallen/TechWiki/wiki/VLANs)\
+   [DHCP](https://github.com/caitlinmallen/TechWiki/wiki/DHCP)\
+   [NAT](https://github.com/caitlinmallen/TechWiki/wiki/NAT)\
+   [DNS](https://github.com/caitlinmallen/TechWiki/wiki/DNS)\
+   [Hierarchical Network Model](https://github.com/caitlinmallen/TechWiki/wiki/Hierarchial-Network-Model)\
+   [Cisco IOS & Commands](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands)\
    [Packet Tracer](https://github.com/caitlinmallen/TechWiki/wiki/Packet-Tracer)
 </details>
 <details>
 <summary>
 [Penetration Testing & Ethical Hacking](https://github.com/caitlinmallen/TechWiki/wiki/Penetration-Testing-&-Ethical-Hacking)
 </summary>
-   [Passive Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Passive-Reconnaissance)
-   [Active Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Active-Reconnaissance)
-   [Exploitation Phase](https://github.com/caitlinmallen/TechWiki/wiki/Exploitation-Phase)
-   [Tools](https://github.com/caitlinmallen/TechWiki/wiki/Tools)
+
+   [Passive Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Passive-Reconnaissance)\
+   [Active Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Active-Reconnaissance)\
+   [Exploitation Phase](https://github.com/caitlinmallen/TechWiki/wiki/Exploitation-Phase)\
+   [Tools](https://github.com/caitlinmallen/TechWiki/wiki/Tools)\
 </details>
  [Linux Command Cheat Sheet](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet)
