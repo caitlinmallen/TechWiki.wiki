@@ -18,7 +18,7 @@
    [*nix File Concepts & Types](https://github.com/caitlinmallen/TechWiki/wiki/*NIX-File-Concepts-and-Types)\
    [Linux Boot Process](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Boot-Process)\
    [Linux Disk Partitions](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Disk-Partitions)\
-   [TSURUGI Linux](https://github.com/caitlinmallen/TechWiki/wiki/TSURUGI-Linux)\
+   [TSURUGI Linux](https://github.com/caitlinmallen/TechWiki/wiki/TSURUGI-Linux)
 </details>
 
 <details>
@@ -37,7 +37,7 @@
 </details>
 <details>
 <summary>
-[Penetration Testing & Ethical Hacking](https://github.com/caitlinmallen/TechWiki/wiki/Penetration-Testing-&-Ethical-Hacking)
+<a href="https://github.com/caitlinmallen/TechWiki/wiki/Penetration-Testing-&-Ethical-Hacking>Penetration Testing & Ethical Hacking</a>
 </summary>
 
    [Passive Reconnaissance](https://github.com/caitlinmallen/TechWiki/wiki/Passive-Reconnaissance)\
@@ -45,4 +45,4 @@
    [Exploitation Phase](https://github.com/caitlinmallen/TechWiki/wiki/Exploitation-Phase)\
    [Tools](https://github.com/caitlinmallen/TechWiki/wiki/Tools)
 </details>
- [Linux Command Cheat Sheet](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet)
+<a href="https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet">Linux Command Cheat Sheet</a>
