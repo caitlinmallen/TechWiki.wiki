@@ -40,4 +40,12 @@
   * Value is the name of the mail server associated with the domain 
 
 ### Iterative and Recursive Queries 
-  
+  * Recursive queries are handled by the local DNS server and goes through the path that runs through the local DNS server, the root server, TLD server, and Authoritative DNS server then back. Local DNS server provides IP address
+* Iterative DNS queries ask the root DNS server to contact the TLD server for the domain. The root server handles everything by passing the query to the TLD server then the authoritative server. 
+### Caching DNS Server
+* Also known as Recursive Server 
+* Local DNS server is critical and acts as a proxy to forward queries into the DNS hierarchy in the recursive model
+* DNS resolver maps the name to the IP address
+  * Resolvers need access to one name server and use that server's information to answer a query directly
+* Also known as BIND
+* Forwarders forward queries it cannot answer to another caching server 
