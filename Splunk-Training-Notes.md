@@ -199,7 +199,7 @@ Indexes
   * In most production environments, forwarders will be used as the source of data input
   * https://docs.splunk.com/Documentation/Splunk/latest/Data/Usingforwardingagents
   * https://docs.splunk.com/Documentation/Splunk/latest/AdvancedDev/ModAlertsIntro 
-### Module 5
+## Module 5
 Search and Reporting App
 * Provides default interface for searching and reporting data
 * Create knowledge objects, reports, dashboards, etc.
@@ -277,7 +277,7 @@ Search Everything
     * failed NOT (success OR accepted) would search success or accepted first
 * Exact phrases are searched in quotes
 * Searches terms with quotes - backslash to escape them ex. Info “user \”chrisV4\” not in database”
-### Module 6
+## Module 6
 Using Fields
 * Fields info 
   * Fields sidebar shows all information extracted at search time
@@ -307,7 +307,7 @@ Using Fields
   * Operators and booleans can cause drastic differences in results due to how they are interpreted
   * IN operator stops you from chaining different operators 
     * Following a field name with values wanted to be included wrapped in parenthesis 
-### Module 7 
+## Module 7 
 Best Practices
 * In search
   * Time to limit the events is the most efficient way to search
@@ -343,7 +343,7 @@ Best Practices
   * Indexes are searched using index= 
     * Can search multiple indexes
   * Wildcards can be used in index values
-### Module 8 
+## Module 8 
 SPL Fundamentals
 * Search Syntax
   * Search language built from 5 components
@@ -418,7 +418,7 @@ SPL Fundamentals
     * -(field) will only affect that field next to it
   * Limit argument 
     * (field)=N
-### Module 9
+## Module 9
 Transforming Commands
 * Order the search results into a data tab for statistical purposes
 * Help transform search results into visualizations
@@ -476,7 +476,7 @@ Transforming Commands
     * Value function
       * Works like list function
       * stats values(field)
-### Module 10
+## Module 10
 Reports and Dashboards
 * Reports
   * Save as > Report 
@@ -497,7 +497,7 @@ Reports and Dashboards
   * Save As > Dashboard panel 
   * Time range picker only works on panels with an inline search
     * Clone to inline
-### Module 11
+## Module 11
 Pivots and Datasets
 * Pivot 
   * Users can design reports without needing to make a search string
@@ -516,7 +516,7 @@ Pivots and Datasets
   * Allowing users access to small bits of data for operational intelligence
   * Select datasets from search bar 
   * Find data and get answers faster
-### Module 12
+## Module 12
 Lookups
 * Intro 
   * Allow you to add fields and values not included in the indexed data
@@ -550,7 +550,7 @@ Lookups
   * Use DB connect app
   * Use geospatial lookups to create queries that can be used to generate choropleth map visualizations
   * Populate events with KV Store fields
-### Module 13 
+## Module 13 
 Scheduled Reports and Alerts
 * Scheduled Reports Intro
   * Report running on a scheduled interval 
