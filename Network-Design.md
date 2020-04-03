@@ -7,6 +7,6 @@ Having everything grouped by topic over lab is easier for me.\
 [DNS](https://github.com/caitlinmallen/TechWiki/wiki/DNS)\
 [Hierarchical Network Model](https://github.com/caitlinmallen/TechWiki/wiki/Hierarchial-Network-Model)\
 [IPSEC and VPNs](https://github.com/caitlinmallen/TechWiki/wiki/IPSEC-&-VPNs)\
-[Network Zoning] (https://github.com/caitlinmallen/TechWiki/wiki/Network-Zoning)\
+[Network Zoning](https://github.com/caitlinmallen/TechWiki/wiki/Network-Zoning)\
 [Cisco IOS & Commands](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands)\
 [Packet Tracer](https://github.com/caitlinmallen/TechWiki/wiki/Packet-Tracer)
