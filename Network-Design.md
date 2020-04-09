@@ -9,4 +9,4 @@ Having everything grouped by topic over lab is easier for me.\
 [IPSEC and VPNs](https://github.com/caitlinmallen/TechWiki/wiki/IPSEC-&-VPNs)\
 [Network Zoning](https://github.com/caitlinmallen/TechWiki/wiki/Network-Zoning)\
 [Cisco IOS & Commands](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands)\
-[Packet Tracer](https://github.com/caitlinmallen/TechWiki/wiki/Packet-Tracer)\
+[Packet Tracer](https://github.com/caitlinmallen/TechWiki/wiki/Packet-Tracer)
