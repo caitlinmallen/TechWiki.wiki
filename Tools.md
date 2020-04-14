@@ -77,3 +77,9 @@ Open Vulnerability Assessment System is a framework for several services and too
 ### Hydra
 ### Medusa
 ### Ncrack
+### BeEF
+Short for the Browser Exploitation Framework. This is a web app penetration testing tool that is able to test client-side attack vectors.\
+BeEF hooks onto one or multiple web browsers for the application to launch directed command modules. Each browser has different security contexts and may provide different unique attack vectors.\
+How to use:\
+* apt install beef-xss
+* Once launched, you need to hook a web browser. 
