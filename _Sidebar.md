@@ -44,4 +44,8 @@
    [Exploitation Phase](https://github.com/caitlinmallen/TechWiki/wiki/Exploitation-Phase)\
    [Tools](https://github.com/caitlinmallen/TechWiki/wiki/Tools)
 </details>
+<details>
+<summary>
+<a href="https://github.com/caitlinmallen/TechWiki/wiki/Forensics-Tools">Forensics Tools</a>
+</details>
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet">Linux Command Cheat Sheet</a>
