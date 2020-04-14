@@ -1,7 +1,7 @@
 # Autopsy 
 
 ## Autopsy Training Notes
-### **Section: 0 **
+### Section: 0
 * Cover the basics of Autopsy 
 * Online version of a 1-day class
 * Assume basic forensics knowledge 
