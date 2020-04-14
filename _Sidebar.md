@@ -6,6 +6,7 @@
 
    [What are Network and Security Controls? ](https://github.com/caitlinmallen/TechWiki/wiki/What-are-Network-&-Security-Controls%3F)\
    [Logging](https://github.com/caitlinmallen/TechWiki/wiki/Logging)\
+   [Zeek](https://github.com/caitlinmallen/TechWiki/wiki/Zeek)\
    [Splunk - Free Training](https://github.com/caitlinmallen/TechWiki/wiki/Splunk-Training-Notes)\
    [VyOS](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#vyos)
 </details>
@@ -47,5 +48,9 @@
 <details>
 <summary>
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Forensics-Tools">Forensics Tools</a>
+</summary>
+
+
+   [Autopsy](https://github.com/caitlinmallen/TechWiki/wiki/Autopsy)
 </details>
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet">Linux Command Cheat Sheet</a>
