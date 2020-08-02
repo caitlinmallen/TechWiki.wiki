@@ -118,3 +118,12 @@ There are different "levels" of command and configuration options
 12. Now we need to define authentication
 13. interface [type] [number]
 14. ip ospf authentication key-chain [name]
+### BGP
+1. Define router instance
+    1. router bgp AS_Number_for_Router
+    2. router bgp 1010
+2. Identify peers
+    1. (config-router) neighbor ip_of_peer remote-as as-number_of_peer
+    2. (config-router) neighbor 192.168.1.2remote-as 2352
+3. Advertise Networks
+    1. (config-router) network 10.10.52.0mask 255.255.255.0
