@@ -5,14 +5,14 @@
 * Cover the basics of Autopsy 
 * Online version of a 1-day class
 * Assume basic forensics knowledge 
-What is Autopsy?\
+### What is Autopsy?
 * Open-source digital forensics platform 
 * Analyzes hard drives, smart phones, media cards, etc. 
 * Designed for:
   * Easy use
   * Fast results
   * Extensibility 
-Autopsy’s History\
+### Autopsy’s History
 * 2001: First open-source release by Brian Carrier 
   * Interface to The Sleuth Kit
   * Linux and OS X use only originally 
@@ -21,11 +21,11 @@ Autopsy’s History\
   * Windows-based
   * Automated
   * US Army funded it 
-Who is Basis Technology?\
+### Who is Basis Technology?
 * Build and maintain Autopsy 
 * Forensics group led by Brian Carrier 
 * Built the Cyber Triage incident response software 
-Agenda:\
+### Agenda:
 * Overview and Installation
 * Cases and Data Sources
 * UI Basics
