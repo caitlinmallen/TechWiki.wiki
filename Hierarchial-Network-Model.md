@@ -1,5 +1,5 @@
 # Hierarchial Network Model
-Three or four layers\
+Three or four layers
 * Border (Not always included) 
 * Core
 * Distribution
