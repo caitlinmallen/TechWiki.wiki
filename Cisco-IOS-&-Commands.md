@@ -131,3 +131,10 @@ There are different "levels" of command and configuration options
 4. If configuring redistribution of OSPF on border router 
     1. To advertise networks shared through OSPF, the following command needs to be included in the BGP configuration 
     2. redistribution ospf instance_number
+
+### Standard ACL 
+1. R2(config)#ip access-list standard STND-1
+2. R2(config-std-nacl)#deny 192.168.11.0 0.0.0.255
+3. R2(config-std-nacl)#permit any
+4. R2(config-std-nacl)#interface Serial0/0/0
+5. R2(config-if)#ip access-group STND-1 in
