@@ -44,6 +44,7 @@ There are different "levels" of command and configuration options
 * [Configuring Switchports](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#configuring-switchports)
 * [DHCP](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#dhcp)
 * [OSPF](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#ospf)
+* [BGP](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#bgp)
 ### Configuring Switchports
 * Access Ports
 * configure - terminal 
@@ -127,3 +128,6 @@ There are different "levels" of command and configuration options
     2. (config-router) neighbor 192.168.1.2remote-as 2352
 3. Advertise Networks
     1. (config-router) network 10.10.52.0mask 255.255.255.0
+4. If configuring redistribution of OSPF on border router 
+    1. To advertise networks shared through OSPF, the following command needs to be included in the BGP configuration 
+    2. redistribution ospf instance_number
