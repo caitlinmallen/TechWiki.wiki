@@ -43,6 +43,7 @@ There are different "levels" of command and configuration options
 * [NAT](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#nat)
 * [Configuring Switchports](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#configuring-switchports)
 * [DHCP](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#dhcp)
+* [OSPF](https://github.com/caitlinmallen/TechWiki/wiki/Cisco-IOS-&-Commands#ospf)
 ### Configuring Switchports
 * Access Ports
 * configure - terminal 
