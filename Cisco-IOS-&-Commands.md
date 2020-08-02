@@ -92,3 +92,28 @@ There are different "levels" of command and configuration options
   * ip nat inside source list [ACL ID] pool [pool name] overload 
   * exit 
   * show ip nat translations 
+### OSPF 
+1. Configure network (if applicable)
+    1. Check subnets
+    2. Assign IPs
+    3. Assign proper gateways to routers, if multiple, increase last octet by 1 to make sure packets can flow between routers and to machines
+        1. Check machines to make sure they have proper gateways 
+    4. Enable interfaces on routers 
+    5. Get wildcard masks of subnets 
+        1. Google it or check Wiki for how to do that if Adam says no Google :/
+2. Configure OSPF on routers
+    1. Enter the Cisco IOS command line
+    2. enable > router ospf [instance_number] (Just put 1 for ease)
+    3. Network [network_address] [wildcard_mask] area 0
+3. Do this on all routers for each subnet they are on
+4. Make sure machines can ping
+5. Enter back into routers to define a keychain 
+6. enable > configure terminal
+7. key chain [name]
+8. key [key-id]
+9. key-string [name]
+10. cryptographic-algorithm [algorithm] 
+11. send-lifetime [start-time] { infinite | end-time | duration seconds} 
+12. Now we need to define authentication
+13. interface [type] [number]
+14. ip ospf authentication key-chain [name]
