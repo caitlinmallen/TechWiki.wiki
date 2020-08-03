@@ -6,6 +6,7 @@ Notes for SEC-350 and used services and software notes will also be here\
 [Proxies](https://github.com/caitlinmallen/TechWiki/wiki/Proxies)\
 [Network DNS](https://github.com/caitlinmallen/TechWiki/wiki/Network-DNS)\
 [AppLocker](https://github.com/caitlinmallen/TechWiki/wiki/AppLocker)\
+[VPNs](https://github.com/caitlinmallen/TechWiki/wiki/VPNs)\
 [Zeek](https://github.com/caitlinmallen/TechWiki/wiki/Zeek)\
 [Splunk - Free Training](https://github.com/caitlinmallen/TechWiki/wiki/Splunk-Training-Notes)\
 [VyOS](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#vyos)
