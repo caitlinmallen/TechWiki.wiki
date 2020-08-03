@@ -3,6 +3,7 @@ Notes for SEC-350 and used services and software notes will also be here\
 [Logging](https://github.com/caitlinmallen/TechWiki/wiki/Logging)\
 [Network Segmentation](https://github.com/caitlinmallen/TechWiki/wiki/Network-Segmentation)\
 [Network Firewalls](https://github.com/caitlinmallen/TechWiki/wiki/Network-Firewalls)\
+[Proxies](https://github.com/caitlinmallen/TechWiki/wiki/Proxies)\
 [Zeek](https://github.com/caitlinmallen/TechWiki/wiki/Zeek)\
 [Splunk - Free Training](https://github.com/caitlinmallen/TechWiki/wiki/Splunk-Training-Notes)\
 [VyOS](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#vyos)
