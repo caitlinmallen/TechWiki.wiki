@@ -81,7 +81,6 @@
 ### Integration
 **ELK**
 * [ELK Bro Guide](https://logz.io/blog/bro-elk-part-1/)\
-\
-**Splunk**
+ **Splunk**
 * [Splunk Add-on for Zeek](https://splunkbase.splunk.com/app/1617/)
 * [SplunkDocs on Zeek](https://docs.splunk.com/Documentation/AddOns/released/BroIDS/Description)
