@@ -7,6 +7,7 @@
    [What are Network and Security Controls? ](https://github.com/caitlinmallen/TechWiki/wiki/What-are-Network-&-Security-Controls%3F)\
    [Logging](https://github.com/caitlinmallen/TechWiki/wiki/Logging)\
    [Network Segmentation](https://github.com/caitlinmallen/TechWiki/wiki/Network-Segmentation)\
+   [Network Firewalls](https://github.com/caitlinmallen/TechWiki/wiki/Network-Firewalls)\
    [Zeek](https://github.com/caitlinmallen/TechWiki/wiki/Zeek)\
    [Splunk - Free Training](https://github.com/caitlinmallen/TechWiki/wiki/Splunk-Training-Notes)\
    [VyOS](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#vyos)
