@@ -63,6 +63,7 @@
 </summary>
 
 
-   [Autopsy](https://github.com/caitlinmallen/TechWiki/wiki/Autopsy)
+   [Autopsy](https://github.com/caitlinmallen/TechWiki/wiki/Autopsy)\
+   [AnyRun](https://github.com/caitlinmallen/TechWiki/wiki/AnyRun)
 </details>
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet">Linux Command Cheat Sheet</a>
