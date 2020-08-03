@@ -10,6 +10,7 @@
    [Network Firewalls](https://github.com/caitlinmallen/TechWiki/wiki/Network-Firewalls)\
    [Network DNS](https://github.com/caitlinmallen/TechWiki/wiki/Network-DNS)\
    [Proxies](https://github.com/caitlinmallen/TechWiki/wiki/Proxies)\
+   [AppLocker](https://github.com/caitlinmallen/TechWiki/wiki/AppLocker)\
    [Zeek](https://github.com/caitlinmallen/TechWiki/wiki/Zeek)\
    [Splunk - Free Training](https://github.com/caitlinmallen/TechWiki/wiki/Splunk-Training-Notes)\
    [VyOS](https://github.com/caitlinmallen/TechWiki/wiki/VyOS#vyos)
