@@ -8,6 +8,7 @@
    [Logging](https://github.com/caitlinmallen/TechWiki/wiki/Logging)\
    [Network Segmentation](https://github.com/caitlinmallen/TechWiki/wiki/Network-Segmentation)\
    [Network Firewalls](https://github.com/caitlinmallen/TechWiki/wiki/Network-Firewalls)\
+   [Network DNS](https://github.com/caitlinmallen/TechWiki/wiki/Network-DNS)\
    [Proxies](https://github.com/caitlinmallen/TechWiki/wiki/Proxies)\
    [Zeek](https://github.com/caitlinmallen/TechWiki/wiki/Zeek)\
    [Splunk - Free Training](https://github.com/caitlinmallen/TechWiki/wiki/Splunk-Training-Notes)\
