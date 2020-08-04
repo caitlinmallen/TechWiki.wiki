@@ -34,5 +34,5 @@
     - Adding filter: Click filter icon
       - Set conditions, event IDs, etc
     - Remove filter: Click filter icon with X through it
-    - Custom Columns: View -\&gt; Custom Columns
-    - Exporting logs: File -\&gt; Export log
+    - Custom Columns: View -> Custom Columns
+    - Exporting logs: File -> Export log
