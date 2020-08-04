@@ -8,27 +8,27 @@
   - RDP logins
   - Looking for lateral movement
     - Event IDs
-      - 21 -\&gt; Logon
-      - 23 -\&gt; Logoff
-      - 25 -\&gt; Reconnect
-      - 24 -\&gt; Disconnect
+      - 21 - Logon
+      - 23 - Logoff
+      - 25 - Reconnect
+      - 24 - Disconnect
 - Security Logs
   - All types of logons and info
     - Logon types
-      - 3 -\&gt; Network logon: Accessing a shared folder, PSExec or banking Trojans
-      - 10 -\&gt; RDP logons and in Terminal Services
+      - 3 - Network logon: Accessing a shared folder, PSExec or banking Trojans
+      - 10 - RDP logons and in Terminal Services
     - Event IDs
-      - 4624 -\&gt; Successful logon
-      - 4625 -\&gt; Failed logon
-      - 4720 -\&gt; New user creation
+      - 4624 - Successful logon
+      - 4625 - Failed logon
+      - 4720 - New user creation
 - System Logs
   - Events logged by the operating system like installs, system/devices changes, drivers, etc.
   - Event IDs
-    - 7045 -\&gt; New service install
-    - 104 -\&gt; Logs clear
+    - 7045 - New service install
+    - 104 -Logs clear
 - Event Log Explorer
-  - New log file: File -\&gt; Open Log File -\&gt; New API
-  - Changing Timezones: View -\&gt; Time correction
+  - New log file: File -> Open Log File -> New API
+  - Changing Timezones: View -> Time correction
     - Default to local machine&#39;s timezone
   - Filters
     - Adding filter: Click filter icon
