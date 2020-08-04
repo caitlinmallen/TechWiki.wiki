@@ -1,0 +1,38 @@
+- Event logs located on Windows 8 &amp; up - C:/Windows/System32/winevt/Logs
+  - Lower versions in root of Sys32
+- Event Logs looked at
+  - Microsoft-Windows-TerminalServices-LocalSession-Manager%4Operational
+  - Security
+  - System
+- Terminal Services Logs
+  - RDP logins
+  - Looking for lateral movement
+    - Event IDs
+      - 21 -\&gt; Logon
+      - 23 -\&gt; Logoff
+      - 25 -\&gt; Reconnect
+      - 24 -\&gt; Disconnect
+- Security Logs
+  - All types of logons and info
+    - Logon types
+      - 3 -\&gt; Network logon: Accessing a shared folder, PSExec or banking Trojans
+      - 10 -\&gt; RDP logons and in Terminal Services
+    - Event IDs
+      - 4624 -\&gt; Successful logon
+      - 4625 -\&gt; Failed logon
+      - 4720 -\&gt; New user creation
+- System Logs
+  - Events logged by the operating system like installs, system/devices changes, drivers, etc.
+  - Event IDs
+    - 7045 -\&gt; New service install
+    - 104 -\&gt; Logs clear
+- Event Log Explorer
+  - New log file: File -\&gt; Open Log File -\&gt; New API
+  - Changing Timezones: View -\&gt; Time correction
+    - Default to local machine&#39;s timezone
+  - Filters
+    - Adding filter: Click filter icon
+      - Set conditions, event IDs, etc
+    - Remove filter: Click filter icon with X through it
+    - Custom Columns: View -\&gt; Custom Columns
+    - Exporting logs: File -\&gt; Export log
