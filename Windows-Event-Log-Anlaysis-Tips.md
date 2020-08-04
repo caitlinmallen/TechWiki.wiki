@@ -36,3 +36,8 @@
     - Remove filter: Click filter icon with X through it
     - Custom Columns: View -> Custom Columns
     - Exporting logs: File -> Export log
+- Helpful Links/Guides to follow 
+  - [Ultimate Windows Logging Basics](https://www.loggly.com/ultimate-guide/windows-logging-basics/)
+  - [Introduction to Event Log Analysis](https://medium.com/@lucideus/introduction-to-event-log-analysis-part-1-windows-forensics-manual-2018-b936a1a35d8a)
+  - [Introduction to Event Log Analysis Part 2, Important Event Codes!](https://medium.com/@lucideus/event-log-analysis-part-2-windows-forensics-manual-2018-75710851e323)
+  - [Windows Ultimate Guide to Security Log Codes](https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/)
