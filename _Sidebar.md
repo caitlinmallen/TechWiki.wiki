@@ -64,6 +64,7 @@
 
 
    [Autopsy](https://github.com/caitlinmallen/TechWiki/wiki/Autopsy)\
-   [AnyRun](https://github.com/caitlinmallen/TechWiki/wiki/AnyRun)
+   [AnyRun](https://github.com/caitlinmallen/TechWiki/wiki/AnyRun)\
+   [Windows Event Log Analysis Tips](https://github.com/caitlinmallen/TechWiki/wiki/Windows-Event-Log-Anlaysis-Tips)
 </details>
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet">Linux Command Cheat Sheet</a>
