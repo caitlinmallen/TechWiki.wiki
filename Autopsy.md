@@ -1,34 +1,1634 @@
-# Autopsy 
+# Autopsy 8 Hour Basics
+## Section: 0
 
-## Autopsy Training Notes
-### Section: 0
-* Cover the basics of Autopsy 
-* Online version of a 1-day class
-* Assume basic forensics knowledge 
+- Cover the basics of Autopsy
+- Online version of a 1-day class
+- Assume basic forensics knowledge
+
 ### What is Autopsy?
-* Open-source digital forensics platform 
-* Analyzes hard drives, smart phones, media cards, etc. 
-* Designed for:
-  * Easy use
-  * Fast results
-  * Extensibility 
-### Autopsy’s History
-* 2001: First open-source release by Brian Carrier 
-  * Interface to The Sleuth Kit
-  * Linux and OS X use only originally 
-* 2012: Version 3 released by Basis Technology 
-  * Started from scratch as a platform 
-  * Windows-based
-  * Automated
-  * US Army funded it 
-### Who is Basis Technology?
-* Build and maintain Autopsy 
-* Forensics group led by Brian Carrier 
-* Built the Cyber Triage incident response software 
+
+- Open-source digital forensics platform
+- Analyzes hard drives, smart phones, media cards, etc.
+- Designed for:
+  - Easy use
+  - Fast results
+  - Extensibility
+
+### Autopsy&#39;s History
+
+- 2001: First open-source release by Brian Carrier
+  - Interface to The Sleuth Kit
+  - Linux and OS X use only originally
+- 2012: Version 3 released by Basis Technology
+  - Started from scratch as a platform
+  - Windows-based
+  - Automated
+  - US Army funded it
+
+### Who is Basis Technology
+
+- Build and maintain Autopsy
+- Forensics group led by Brian Carrier
+- Built the Cyber Triage incident response software
+
 ### Agenda:
-* Overview and Installation
-* Cases and Data Sources
-* UI Basics
-* Analyzing the Data Sources
-* Tagging, Commenting, and Reporting
-* Installing 3rd Party Modules
+
+- Overview and Installation
+- Cases and Data Sources
+- UI Basics
+- Analyzing the Data Sources
+- Tagging, Commenting, and Reporting
+- Installing 3rd Party Modules
+
+## Section 1: Basic Concepts
+
+- Outline the general concepts before we make a case and start analyzing data
+  - Investigation workflow
+  - Deployment types
+  - Central repository
+
+### Basic Investigation Workflow
+
+- Step 1: Make a case
+  - Case name
+  - Directory to store the results in
+- Step 2: Add a data source
+- Step 3: Configure ingest modules
+  - How to analyze the source
+- Step 4: Review the results from the modules
+  - Manually look for and examine
+- Step 5: Tag results
+- Step 6: Make the final report
+  - Copy and paste into another report or share
+
+### Deployment Types
+
+- Desktop/Single User
+  - Functionality
+    - Cases can be opened by one person at a time
+    - Similar approach to every forensics tool
+  - Technical
+    - Everything run on a single computer
+    - Works out of the box with a simple installer
+    - Launching Autopsy will start all embedded services
+- Cluster/Multi-User
+  - Functionality
+    - Cases can be open by multiple examiners at the same time
+      - Can see other&#39;s work in real time
+    - Auto Ingest mode where new media is automatically analyzed 24/7 by multiple nodes
+      - Will grab a new piece of data to process after one is finished
+    - Faster analysis because database is faster
+  - Technical
+    - User experience the exact same
+    - Uses central servers for database, index, etc
+    - Uses central high speed storage
+
+### Central Repository
+
+- What is the central repository?
+  - Database that stores data from past cases
+    - MD5 hashes
+    - Comments
+    - Wifi SSIDS
+- Why is it needed?
+  - Easily access important data from past cases
+  - Typically has case-specific databases
+    - Smaller and easier to manage databases
+    - Archival
+- Use cases
+  - Other occurrences content viewer shows if a file was seen in a past case
+  - Comments about a file can be stored in the repository and shown when the file is seen again in the future
+  - Centralized management of notable hash sets -\&gt; You don&#39;t need to manage hash sets and manually find them
+  - Automatically flag files if they were previously tagged as notable
+- Deployment types
+  - Two types:
+    - SQLite
+      - Requires no other installation
+      - Single-user at the moment
+      - Do not put on a network share and have multiple people use it, it will cause problems
+    - PostgresQL
+      - Database stored on a server
+      - Can be used by multiple users at a time
+      - Can use the same server for multi-user cases
+- Picking a type
+  - Single person set-up -\&gt; SQLite
+  - Multi-person lab -\&gt; PostgreSQL
+    - Easy to set up
+
+## Section 2: Installation
+
+- Install Autopsy on each examiner&#39;s computer
+  - Install multi-user Cluster
+  - Configure Autopsy
+- Needs to be installed on examiner&#39;s computer or VM for single and multi-user
+- Steps for Windows:
+  - Download &quot;.msi&quot; installer
+  - Use default values
+  - Will install in a version specific folder and can have multiple versions installed at once
+- Steps for Linux:
+  - Running\_Linux\_OSX.txt has more details
+  - Install dependencies using package management tool
+    - Java, TSK, PhotoRec, etc.
+  - Download ZIP file of Autopsy and expand
+  - Run &quot;unix\_setup.sh&quot; to copy files to Autopsy
+- Installing Multi-User Services
+  - You need at least
+    - Central NAS storage
+    - 2 dedicated services
+  - Install PostgreSQL and Active MQ on one server
+  - Install Solr and text index on the other
+  - Ensure all clients can access central storage at the same UNC or drive letter path
+- Configuring Multi-User Clients
+  - Go to each client \&gt; Options panel \&gt; Multi-User
+    - Fill in host names, usernames, etc. for Solr and test connection
+  - You need to enable the Central Repo
+    - Enable it!
+      - Tools \&gt; Options \&gt; Central Repo \&gt; Use Central Repo
+  - Pick the database
+    - SQLite Repo: Default location in AppData
+    - PostgreSQL: Enter server name, username, and password
+- Machine Translation
+  - To translate text, you need to enter Google or Microsoft key for API
+  - Tools \&gt; Options \&gt; Translations
+- Other configurations
+  - Hash sets
+  - Keywords
+  -
+- Will deal with in another module
+
+## Section 3: Cases and Data Sources
+
+- Goal: To outline the ideas of how you organize data into a case and how to add data to the case
+  - Creating cases
+  - Adding data sources
+  - Types of supported data sources
+- What is a case?
+  - A case groups the investigation data you are going to analyze
+    - Up to you how many cases you create and how
+      - By investigation
+      - By host within an investigation
+    - Factors to consider:
+      - Only once case can be open at a time
+      - Reporting is done at a case-level
+  - Cases are automatically saved
+- Making a case
+  - At startup in the popup
+  - Case Menu in the top bar
+  - Specify case name and base directory
+    - Optionally you can define other metadata
+  - Each Autopsy case has a directory
+    - Notion of a &#39;base&#39; directory
+      - C:\Cases for example
+    - Makes a folder in this base directory with the case name
+      - C:\Cases\Case01
+    - In a multi-user cluster, all examiners need to have access to the case directory at the same path
+  - Case directory contents
+    - db: SQLite database that stores basic case info and data source info
+      - Only in standard single user cases
+    - Export folder
+    - Reports folder
+    - ModuleOutput Folder
+    - Can change these default locations
+  - Data Sources
+    - Its the data you want to analyze
+    - Autopsy supports
+      - Disk images
+      - Local drives
+      - Logical files
+      - Output from Autopsy Logical Imager
+      - Unallocated Space files (no structure)
+    - Adding a data source
+      - Brought to the data source menu after opening case or can do this in toolbar menu
+  - What happens when you add a data source?
+    - Depends on the source
+    - Goal: Populate the case database with basic information about
+      - The data source itself
+      - Files inside the data source
+    - Example:
+      - Size and name information of E01 files added
+      - File system scanned and a row is created in database for each file
+  - What gets stored in the database?
+    - Tables, a shitton
+      - File metadata
+        - Names and parent folder path
+        - Times (modified, created, etc.)
+        - Size
+        - MD5 hash
+        - Whatever the hell it finds
+      - Partition layouts
+      - The database does not have copies of file content, just metadata to stay small
+  - Data sources: Disk Image Formats
+    - Supported formats
+      - Raw (dd) single and split
+      - E01
+      - Raw disk images of phones (Android)
+      - Virtual machine formats
+    - Process
+      - You need to point Autopsy at the first images, it does the rest
+      - All it needs is the first image file
+        - E01 -\&gt; E01, E03, etc.
+        - 001 -\&gt; 002, 003, 004, etc.
+        - bin -\&gt; Image(2).bin, Image(3).bin
+      - Does not validate E01s directly on import
+    - Disk Image Analysis
+      - Uses TSK to analyze the contents of the image
+      - Detects Volume Systems that break the disk into partitions
+      - Detects File Systems that organize a partition so that files can be stored
+    - Volume System Analysis
+      - Volume systems organize the disk image into one or more volumes (or partitions)
+      - Located near the beginning of the disk image
+      - Autopsy/TSK support:
+        - DOS
+        - GPT
+        - Mac
+        - BSD
+        - Solaris
+      - Autopsy will show areas of the disk that are not in a volume
+      - Each volume and unused space by Autopsy/TSK i to look for a file system
+      - If no volume is found, the entire image is analyzed for a file system
+        - Flash media
+          - Typically don&#39;t have a volume system but have the entire thing be a file system
+    - File System Analysis
+      - Are data structures that allow operating systems to store files
+      - Located typically at the beginning of a disk image or inside a volume
+      - Supported file systems
+        - NTFS
+        - FAT, ExFAT
+        - HFS+
+        - ISO9660
+        - Ext2/3/4
+        - YAFFS2
+        - UFS
+  - Orphan Files
+    - Deleted files that no longer have a parent folder
+    - They are accessible in the $OrphanFiles folder
+    - Finding orphan files in a FAT file system is time intensive
+      - Every cluster must be read and analyzed
+      - Can be disabled when image is added
+  - Carving
+    - Recovers deleted files without relying on file system knowledge
+    - Relies on file structure internals
+      - JPEG
+      - PDF
+      - Word Doc
+      - EXE
+      -
+    - Needed when File system does not have pointers to file content anymore
+    - Scan each unallocated block to see if a file type starts there
+    - When found, scan for a footer for that type
+  - Carving in Autopsy
+    - Autopsy includes PhotoRec
+      - Open source carving tool
+    - Runs on unallocated space
+    - Carved files are added to $CarvedFiles folder
+    - This is not done when the data source is added, it is done with ingest modules
+  - Unallocated space
+    - Seen as a file
+    - Directly in a volume or $Unalloc file
+    - Named based on this syntax:
+      - Unalloc\_ParentID\_StartByte\_EndByte
+      - Unalloc\_1234\_3875940\_53948572
+  - Adding a Disk Image
+    - Wizard process lets you select the data source
+    - Specify disk image and find the path of the disk image
+    - Can choose to ignore orphan files, choose timezone, secretor size, and add hash values
+  - Disk Image Limitations
+    - No RAID
+    - No Logical Volume Management/Dynamic Disks
+    - No Bitlocker
+
+- Data source: Local Drive
+  - Local drives on your system like C: or E:
+    - You can analyze them:
+      - Preview the live system (Triage)
+      - USB-attached device (Write-blocker)
+  - Local Drive Analysis
+    - Same process for disk images
+      - Scan for volumes
+      - Scan for file systems
+      - Add files to database
+    - Will need administrator to access all drives
+    - Analysis cannot be performed if USB device is removed
+  - Adding a Local Drive
+    - Select drive, timezone, orphan files, create a VHD
+  - Making a VHD file
+    - Allows you to make a sparse VHD while analyzing
+      - Useful for triage
+    - When data is read, Autopsy determines if it has seen that sector before, if not, it will make a copy into VHD
+    - If you analyze the entire drive, you get a complete image
+    - Choose Make a VHD option
+    - Dy default will pick a file name in the case folder
+    - Choose Update Database option if you want Autopsy to update the case database to refer to the VHD after it is complete
+      - Otherwise will have it reference somewhere else
+- Data source: Local files
+  - Local are those that are stored on the computer&#39;s file system
+    - Collection of JPEG or Word docs
+    - LO1 file
+  - Process:
+    - User specified file or folder to add
+    - Folders are recursively added
+    - Basic info about each file is added to DB
+      - Times are ignored
+    - Files are not copied or moved
+      - Manually copied if they are on USB
+    - When you add in files, browse to where to analyze
+    - When you add them, they&#39;re added in as a logical file set
+- Summary
+  - Data sources are the things you add to a case
+  - Structure is analyzed and metadata added to the database
+  - Autopsy supports disk images, local drives, local files, and other common formats
+
+### Section 4: UI Basics
+
+- Goal: Present the basic UI concepts you need after you add data
+  - UI Flow
+  - Contents of the tree
+  - Ways to view the file contents
+- Basic UI Flow
+  - Tree on left hand side you select things from
+  - You can view set of items in upper right hand corner
+  - Selecting upper right corner lets you view it on the right hand lower side
+- The Tree Structure
+  - 5 Top level nodes
+    - Data sources
+    - Views
+    - Results
+    - Tags
+    - Reports
+  - Data sources area
+    - Shows data in case organized by drive layout and directories
+    - Allows you to find specific files by path
+    - Collapsed by default
+  - Views area
+    - Same files organized by metadata
+    - Same data as Data Sources just organized differently
+    - Use this area to focus on files by a certain type
+    - Can organize by extension or file signature (MIME Type)
+      - Extensions are available immediately
+      - File type filtering requires all files to be analyzed
+      - More accurate
+    - View by size
+      - Looking for large files for a use case
+      - Encrypted volumes or virtual disks
+  - Results Area
+    - Shows results from background analysis ingest modules
+    - Has lower-levels of organization
+      - Extracted content contains the most
+      - Specialized ones are separated out in different layer
+  - Tags and Reports Areas
+    - Tags area show what files and results are tagged
+    - Reports are reports you or a colleague or a module generated
+  - Group by Data Source
+    - By default the top 5 are used
+    - You can choose to organize the tree by data sources
+    - Makes it easier to focus on results for a specific data source
+    - Change grouping for specific drive, hosts, etc.
+    - Change group by:
+      - Display settings \&gt; Gear icon \&gt; Different ways
+      - You are prompted to change it if a case has more than 5 data sources
+  - The Table
+    - When you select a node in the tree, its contents are in the upper right
+    - By default its table view
+    - You can rearrange columns and ordering is saved
+    - Results are organized into pages to improve computer performance
+    - You can search in the table by typing when any row is selected and a magnifying glass will popup and become a search bar you are typing in
+    - Table icons:
+      - Many rows will have the first 3 columns to give you context about them
+      - First column: Score
+        - Red exclamation means the item is notable
+          - Hash hit or notable tag applied
+        - Yellow triangle means the item is suspicious
+          - Marked as interesting by module
+          - Normal tag applied
+      - Second column: Comment
+        - Yellow page shown if theres a command
+        - When you make a tag you can add a comment
+        - Central repo commenting on a file shows that comment
+      - Third Column: Occurrences
+        - How often this item has been seen in past cases
+        - Requires central repo
+  - Translating file names
+    - Names can be translated
+  - Thumbnails
+    - Can use thumbnail view to see images and videos
+    - Organized into pages for performance
+- Content Viewers
+  - Displays contents or metadata about selected item
+  - Hex viewer
+    - Shows raw contents in a hex editor form
+    - Always enabled if file has contents
+    - Can launch HxD if you need more powerful features
+  - Text/Strings
+    - Text contains various sub viewers that are text related
+    - Strings:
+      - Shows data that could be text in a given encoding
+      - Can have false positives
+    - Equivalent of running the strings command
+  - Indexed Text
+    - Shows what text is in the keyword search index
+    - For supported file types: shows the text after parsing the structure
+      - It knows your PDF vs DOC
+    - For unsupported file types, it shows strings
+  - Translation
+    - Uses Google or Bing translate if configured
+    - Translates the same text as shown in Indexed Text
+  - Application
+    - File type-specific viewer
+      - Picture
+      - Video
+      - SQLite
+      - HTML
+      - Registry
+      - Binary PList
+      - Etc
+    - Not a generic viewer like hex or raw text
+    - Choosing an image
+      - Allows for rotation and zooming
+    - Choosing a video
+      - Plays video
+    - SQLite DB
+      - Pulldown of tables and rows
+      - Can page through if paged
+      - Not the most powerful SQLite tool and shows the basics
+      - If you want to do queries or advanced things, export and open in dedicated SQLite tool
+    - HTML Files
+      - Remotely load images with Download Images
+      - Strips down tags that reaches out to a website to prevent reaching out and alerting that site
+      - Removes references to external sites and download images reaches out
+      - Can only do certain things, JavaScript may get executed so to make sure nothing gets reached out to, turn off the Internet connection briefly
+    - Message
+      - Email-like display to show email and texts
+      - Header info and text, RTF, and HTML
+    - File Metadata
+      - Shows metadata about selected file
+      - Similar to data in table but easier to copy and paste
+    - Results
+      - Shows analysis results associated with selected item
+      - Shows all extracted data
+      - Data comes from a database blackboard
+    - Annotations
+      - Shows all examiner related data
+      - Comments and tags applied from past and current cases
+    - Other Occurrences
+      - Shows where else the selected item was seen in the past
+        - Occurrences in the same case as well for other data sources
+    - 3rd Party Content Viewer: Text Summarizer
+      - Not part of open source package
+      - Name finder and translator
+        - Uses Basis Technology text analysis
+    - 3rd Party Software: Video Triage
+      - Lets you get snapshots of parts of a video
+      - Free download from autopsy.com
+
+- Content Viewer: Defaults
+  - When a new file is selected, it can either:
+    - Stay on the same viewer
+    - Choose the most relevant viewer
+      - Hex and strings only relevant if nothing else is
+  - To change: Gear icon above tree
+- UI Basics: Other
+  - History button
+    - History buttons to pull back out of a dead end lead
+    - Back and forward buttons above Data Sources
+  - Progress bar and Cancellation
+  - Ingest Inbox
+    - Shows users what has been found in background tasks
+    - Envelope logo in menu bar
+  - Search for files by metadata
+    - Search database for files by everything but keywords
+    - Tools \&gt; File Search by Attributes
+  - File Exporting, Viewing, etc
+    - Export a copy of a file
+    - View in external viewer
+    - View in a new &quot;undocked&quot; content viewer
+  - Additional INterfaces
+    - Nearly all data can be found in the main UI
+    - There are some other more focused interfaces
+      - Timeline: Display events sorted by time
+      - Image Gallery: Displays pictures and videos grouped by folder
+      - Communications: Displays accounts, messages, call logs, etc.
+    - Opened in the toolbar next to Add Data Source
+- Lab Questions
+  - 59 databases
+  - 5242880
+  - No
+
+### Section 5: Analyzing Data Sources
+
+- Goal: Outline the basic approach that is taken to analyze the data
+  - Ingest modules
+  - File prioritization
+  - Ingest filters
+- Ingest Modules
+  - Plug-in modules responsible for analyzing the data on the data source
+    - Hashing
+    - Keyword searching
+    - Web activity
+    - Registry analysis
+    - File type identification
+    - Extension mismatch
+  - Two types:
+    - File ingest modules
+      - Every file that comes out of image goes down a pipeline of modules
+      - Calculate hash, hash lookup, EXIF extraction, Add text to keyword search index, etc.
+    - Data source ingest modules
+      - Not given reference to every file but to the data source
+      - Analyze the data source
+      - Web browser analysis
+      - Registry analysis
+      - Know they are looking for a specific file or registry hive at a certain path
+    - File ingest can see inside ZIP files
+    - When you configure modules, some are file ingest and run for a while or some are data source and run shortly
+    - Ingest filters stop file ingest modules
+
+- File Prioritization
+  - Ingest manager runs in the background and schedules the files for analysis
+  - Files go down the pipeline based on priority
+    - User folders
+    - Program files and other root folders
+    - Windows folder
+    - Unallocated space
+  - If a 2nd image is added while the 1st is still being ingested. The two are done in parallel
+    - Files from image 2 could be highest priority
+- Data Source Level Ingest Modules
+  - Run on an entire data source
+  - Better for more focused analysis
+    - Query database for fileset
+    - Analyze set of files
+    - Post results
+  - File Level Modules
+    - Review every file
+    - Analyzes relevant files
+    - Posts results
+- Running Ingest Modules
+  - From data source wizard
+  - Right click on data source
+- Module Settings
+  - Modules might require configuration
+  - Basic options that may exist when enabling the module
+  - More detailed configuration from Global Settings or Tools \&gt; Options
+- Unallocated Space
+  - Can choose to analyze unallocated space
+  - They go last in the pipeline due to lack of interesting things
+- Ingest Filters
+  - Allow you to only allow certain file types down the pipeline
+    - Only jpegs or pngs
+    - Only files in Desktop
+  - Useful for triage or preview situations
+  - Tools \&gt; Options for filters
+- Official Ingest Modules
+  - Autopsy comes with
+    - Hash lookup
+    - Keyword search
+    - Embedded file extraction
+    - Recent activity
+    - Email
+- Blackboard Artifacts
+  - Ingest modules will save their results as Blackboard Artifacts
+  - Artifacts have a type and one or more attributes
+    - Examples:
+      - Web bookmark
+      - Hash hit
+      - Encryption detected
+  - Autopsy comes with many predefined types and modules can make their own
+  - Each artifact has one or more attributes
+  - Each attribute is a type and value pair
+  - Modules can choose what they add to an artifact
+- Viewing Artifacts
+  - Shown in the tree under Extracted Content
+  - Shown in Results content viewer
+  - Included in reports
+
+### Section 6: Hash Lookup Module
+
+- Goal: Outline how to use and configure the hash lookup ingest module
+- What does it do?
+  - Calculate MD5 hash of files
+  - Stores hash value in case database
+  - Looks up hash in hash sets
+  - Marks file as:
+    - Known (NSRL) good or bad
+    - Known Bad or Notable
+- Why Should You Use it?
+  - Include MD5 hashes in reports
+  - Make ingest faster and skip known files using NSRL
+  - To hide known files in the UI
+  - Identify notable files
+  - Keep central repo up to date and correlate with past cases
+- Hash Calculation
+  - Skips unallocated space files
+  - Calculates MD5
+  - Stores hash in case database
+  - If file has a hash, does not calculate it again
+- Hash Set Lookup Step
+  - Looks up MD5 in all configured hash sets
+    - Does not stop at first hit
+  - Supported hash sets
+    - NIST NSRL
+      - Flagged as KNOWN
+    - EnCase
+    - The Sleuth Kit SQLite format (.kdb)
+    - Md5sum
+    - Hashkeeper
+  - Known status of a file
+    - Every file has one
+      - Known
+      - Known Bad / Notable
+      - Unknown - default
+  - What can you configure?
+    - Databases to use
+    - Always calculate hash values
+  - Where do you see the results?
+    - Known files
+      - May be ignored by other modules
+      - Can be hidden from the views area
+        - Users option but by default hidden
+      - Can be hidden in the directory hierarchy
+        - User option
+        - Default to not hide
+    - Notable hits
+      - Shown as hash hits section of the tree
+        - Organized by hash set name
+      - Message in ingest inbox
+  - Analysis Shortcut
+    - We only know a small number of notable files
+    - There are typically more not yet known notable files near a known notable file
+    - A right-click can bring you directly there with View File in Directory
+  - Configuring Hash Hits
+    - Open Hash Lookup Module Settings:
+      - Tools \&gt;Options
+      - Global Settings
+  - Importing a Hash Set: Indexes
+    - Most hash sets aren&#39;t sorted
+      - Slow
+    - If you import a hash set that is not sorted, Autopsy will make an index
+      - Separate file with &quot;-md5.idx&quot; at end
+  - Destination
+    - Hash sets can be stored
+      - Locally - Only my PC
+      - Remotely - Central repo
+    - The central rep allows you to store info about where the hash set came from
+  - Importing a Hash Set
+    - Browse to the has set or index file
+      - Pick destination
+      - Edit display name
+      - Verify type
+      - Disable inbox messages if it has a lot of false positives
+    - If the database does not have an index, press the Index button
+      - Can take a bit
+    - After you&#39;ve created the index, copy the -md5.idx file for your co worker so they don&#39;t need to
+      - Or remote hash set
+    - Index for NSRL can be downloaded from sleuthkit.org
+    - If you overwrite a Hash Set that has been added, re-index it to get updates
+  - Creating a Hash Set
+    - Create locally or remotely
+      - Local - SQLite database format
+      - Remote - Central Repo
+    - Create them from options panel
+    - Specify
+      - Location
+      - Name
+      - Type
+    - Right click and choose &quot;Add file to hash set&quot;
+      - Can only write to hash sets you&#39;ve made
+    - Add a list of hash values to an existing set
+    - Choose &quot;Add Hashes to Hash Set&quot; from options panel
+  - End of Case
+    - Some examiners maintain a hash set of all previously tagged files
+      - You can do this two ways
+        - Update a local hash set at the end of the case using a report module
+        - Enable the central repo and it will automatically update when you tag as notable
+
+### Section 7: The &quot;Simple&quot; Modules: File Type ID, Extension Mismatch, Exif, etc.
+
+- Outline the use of several small, focused modules
+  - File Type Identification
+  - Extension mismatch
+  - Exif
+  - Interesting files
+  - Encryption detection
+- File Type Module
+  - What does it do?
+    - Determines file type based on signatures
+      - Identifies JPEG based on file starting with 0xffd8
+    - Stores type in database for other modules
+  - Why would you use it?
+    - More accurately identify the file type
+    - Many modules need this info
+    - Should always have it enabled so you do not have to rely on extensions
+  - Configuration requirements:
+    - None
+  - Details
+    - File-level ingest module
+    - Uses Tika open source library
+    - Detects hundreds of file types and reports them as a MIME type
+      - application/zip
+      - audio/mpeg
+      - image/jpeg
+      - application/octet-stream -\&gt; Unknown type
+  - Where do you see results?
+    - File metadata tab
+  - Custom File Types
+    - You can define your own file types if Autopsy does not
+      - Tools \&gt; Options \&gt; File Types
+    - Specify
+      - MIME Type
+      - Offset signature
+      - Signature
+      - Alert if this file type is found
+- File Extension Mismatch Module
+  - What does it do?
+    - Compares file&#39;s extension and file type
+    - Flags if extension is not associated with type
+  - Why would you use it?
+    - Detect files that someone may be trying to hide
+  - Configuration
+    - File types to focus on
+    - Skip known files (Default: true)
+    - List of extensions for each file type
+  - File Types
+    - Can make a lot of false positives
+      - Lots of files get renamed to .tmp or .bak
+      - Lots of files have a .0 or .1 extension
+    - Can reduce false positives by focusing on file types
+      - Multimedia and executables only are the default
+  - Where are the results?
+    - Results tree
+  - Configuration Panel
+    - Can change rules
+    - Global settings or Tools \&gt; Options for configuration panel
+    - Change extensions associated with a file type
+  - Add Extension
+    - New Extension in config panel and add extension to be allowed for a filetype
+  - Add Type
+    - New Type in config menu and add MIME type
+- Exif Module
+  - What does it do?
+    - Extracts the EXIF data from JPEGS
+    - Stores metadata in blackboard
+  - Why use it?
+    - Identify camera type used for photo
+    - Identify time picture was taken
+    - Identify geo-coordinates
+  - Configuration:
+    - None
+  - Results are found in:
+    - Results tree in EXIF Metadata
+- Embedded File Extractor
+  - What does it do?
+    - Extracts embedded files from container files
+    - Opens ZIP, RAR, and archive files
+    - Extracts images from Office and PDF files
+  - Why should you use it?
+    - To extract all files on system
+  - Configuration:
+    - None
+  - Details
+    - Extracted files are saved inside of case folder
+    - Added back into the ingest pipeline for analysis
+      - Same priority of parent file
+    - Flagged if it was password protected
+  - Where do you see the results?
+    - In the tree like any other file
+  - Supply a password
+    - Right click on the ZIP and supply password to open
+- Email Module
+  - What does it do?
+    - Searches for MBOX, PST, and MSL files
+    - Added email artifacts to blackboard
+    - Adds attachments as children of messages
+    - Groups threads
+  - Why should you use it?
+    - Identify email based communication
+  - Configuration
+    - None
+  - Where do you see results?
+    - Communications Viewer UI
+    - In tree
+- Interesting Files Module
+  - What does it do?
+    - Flags files and folders that you think are interesting
+  - Why should you use it?
+    - To alert and notify when files are found
+      - iPhone backups
+      - VMWare images
+      - BitCoin wallets
+      - Cloud storage clients
+  - Configuration
+    - You need to make the rules
+    - Rules are in the options panel \&gt; Interesting Files \&gt; Ruleset
+    - Several optional fields
+      - Types - match files, directories, or both
+      - Names - full name, extension, substring/regex
+      - Parent path
+      - Size
+      - MIME Type
+      - Dates
+    -
+      - VMWare Ruleset 1
+        - Types: Files
+        - Full Name: vmplayer.exe
+        - Name: Program EXE
+      - VMWare Ruleset 2
+        - Type: Files
+        - Extension: vmdk
+        - Name: VMDK File
+  - Encryption Detection Module
+    - What does it do?
+      - Flags files or volumes that may be encrypted
+    - Why use it?
+      - Ensure that you are aware files that contain evidence are encrypted
+    - Detects:
+      - Passwords on Office docs and Access DBs
+      - Possibly on encrypted files or volumes
+        - High entropy, multiples of 512 bytes, no known file type to detect encryption
+        - Could detect compression on accident
+    - Where do you see results?
+      - Results section as detected or suspected
+  - Plaso Module
+    - What does it do?
+      - Uses the open source Plaso tool to parse various logs and file types to extract out time stamps
+    - Why use it?
+      - Extract as many dates and times as possible for timeline
+    - Notes:
+      - Some timestamps duplicate what Autopsy extracts
+      - It can take a considerable amount of time to run, so it may be disabled by default
+      - Longest running module
+    - Configuration
+      - Some features disabled because they are slow
+      - Enable them if you want
+        - Registry timestamps
+        - PE Headers (executables)
+  - Virtual Machine Extractor module
+    - What does it do?
+      - Analyzes virtual machines found in data source
+    - Why use it?
+      - Process those VMs inside the data source
+    - What does it do?
+      - Detects vmdk and vhd files in data source
+      - Makes a local copy of them
+      - Feeds them back in as data sources
+    - Configuration:
+      - None
+    - Results
+      - New data sources are then added
+- Data Source Integrity module
+  - What does it do?
+    - Validate and calculate the hash of disk image
+  - Why use it?
+    - Ensure integrity of evidence
+  - What does it do?
+    - Retrieves hash from E01 or whatever was entered when data source was added
+    - Calculates current hash
+    - Generates an alert if the entered hash is different
+    - Saves hash if there was not already one
+  - Results
+    - Failures are shown in tree as Verification Failure in Extracted Content
+
+### Section 8: Recent Activity
+
+- Goal: Outline basic features of Recent Activity Module
+  - Web artifacts
+  - Users
+  - USB Devices
+  - Recycle Bin
+- What does it do?
+  - Focused on recent user activity and extracts
+    - Web activity
+      - Bookmarks, cookies, downloads
+    - Registry analysis
+      - USB devices
+      - User accounts
+      - Installed programs
+      - Program runs
+    - Recycle bin analysis
+- Why should you use it?
+  - To learn what user was doing on computer
+  - Websites, connected places
+- Where to find results
+  - In tree
+- Configuration options
+  - None
+- Web artifacts
+  - Different browsers support different things
+  - History, cookies, and bookmarks are all collected for Chrome, Firefox, IE, Edge, and Safari
+  - Can support Android browsers
+  - Chrome has the most coverage with cache
+  - Firefox is second most coverage with auto fill info
+- Viewing Web Artifacts
+  - Many systems will have multiple browsers
+  - Autopsy merges the results together
+  - The Web Bookmarks node in the tree has results from all browsers
+  - The Program Name column lets you differentiate
+- Web Bookmarks Column Attributes
+  - Source file: where data was extracted from
+  - URL: Bookmark URL
+  - Title: Title of page
+  - Date of creation
+  - Program name for browser
+  - Domain: Base domain of URL
+- Web Cookies Common Attributes
+  - Source file
+  - URL
+  - Date/Time
+  - Name &amp; Value: Cookie name and value pair
+  - Program name
+- Web Download Common Attributes
+  - Source file
+  - URL
+  - Date Accessed: Date downloaded
+  - Path: Location file downloaded to
+  - Program Name: Browser
+- Web Download Shortcut
+  - Right click on row to go to download location
+  - Will parse zone identifier files
+    - If copied over a network share if no web history for it
+- Web History Common Attributes
+  - Source file
+  - URL
+  - Date accessed
+  - Referrer: Previous URL
+  - Title
+  - Program Name
+- Web Form Auto Fill
+  - Shows name and value pairs that user entered into web forms
+  - Can have hundreds or thousands of entries
+  - Can find identifying information
+- Web Cache
+  - Shows files that were used by web pages
+  - Shows original paths and dates
+  - Seeing files
+    - Right click and choose View File in Directory
+- Web Search Analyzer
+  - Runs after all of the browser-specific sub-modules
+  - Queries blackboard for web history artifacts
+  - Detects which URLs are for queries
+  - Creates new artifact for each search term
+  - Where?
+    - In Tree called Web Search
+- Registry Analysis
+  - Uses RegRipper to analyze registry hives
+  - RunRipper
+    - Open source tool
+  - Engine that has modules for different hives
+  - Modules analyze registry contents and display results
+  - It is not an interactive registry analysis tool
+- Registry Analysis
+  - Autopsy parses some of the RegRipper outputs into artifacts
+    - Connected USB devices
+    - Installed programs
+    - Programs that were run
+    - User account information
+  - Raw RegRipper data in text form
+- Process of Registry Analysis
+  - Queries for hives in system32\config
+  - Queries for NTUSER.dat hives
+  - Runs appropriate RegRipper profiles
+- Where do you find the results?
+  - Tree
+    - Devices attached
+    - Installed programs
+    - Etc
+  - Reports section how to
+    - Bottom of tree
+- Recycle Bin
+  - When you delete a file -:\&gt; Moved to Recycle Bin folder by default
+    - New names beginning with $R
+  - Autopsy will parse an associated manifest file ($I file) that list where they came from and:
+    - Make a Recycle Bin artifact list with the original path and deleted time
+    - Create a deleted file entry in the location where the file originally existed
+
+### Section 9: Keyword Search
+
+- Goal: Outline the basic features of Keyword Search Module
+  - Making index
+  - Searching the index
+  - Maintaining keyword lists
+- What does it do?
+  - Updates and searches a text index to enable text-based searching
+- Why use it?
+  - Search for common case-related terms
+  - Search for people
+  - Search for computers
+  - Use regex to search for emails or URLs
+- What is a text Index?
+  - Similar concept to the hash set index
+  - A text index contains a sorted list of words
+  - Each word has a list of documents it was found in
+  - When adding documents to an index:
+    - Words are added if they do not already exist
+    - The document ID is added to each word
+  - When searching an index
+    - The specified word is found in the sorted list
+  - Making an index is time intensive but makes searches easy after
+    - Other tools start from scratch and analyze the drive in real time which is also time intensive but for each search
+  - Autopsy Text Indexes
+    - Uses Apache Solr as search engine
+      - Open source search engine
+    - Each case gets own index inside case folder
+    - Will contain:
+      - File names
+      - Text from file content
+      - Text from artifacts
+- Creating an Index
+  - Keyword Search Ingest Module
+    - Responsible for adding text to the index
+    - Ignores known NSRL files
+    - Intelligently extracts text from each file
+      - It knows PDF vs DOCX
+    - Solr breaks the text into words then updates the index
+  - Text Extraction: Tika
+    - Relies on open source library, Apache Tika for common file formats
+      - Supports:
+        - Office, PDF, OpenDoc, RTF
+        - Metadata from audio, video, etc
+  - Text Extraction: HTML
+    - Most HTML text extractors focus on the content
+    - We want to search comments and javascript
+    - Comments and JS at end of document along with normal visible text in document
+  - Text Extraction: Strings
+    - If the file is not known to Tika or is corrupt, a generic strings extraction approach is used
+      - Looks for bytes that could be a string in some language
+    - Two settings:
+      - Encodings
+      - Languages
+    - The more encodings and languages you add, the more false positives you will get
+    - Tools \&gt; Options or Global Settings for strings extraction
+
+- Text Normalization
+  - Search engines have a normalizing text notion
+  - Autopsy will:
+    - Make all searches case insensitive
+    - Normalize unicode sequences
+      - Half-width vs full-width characters
+      - Accents stored as a single value vs two
+
+- Searching an index
+  - Keyword Types and Lists
+    - Search for:
+      - Exact matches
+      - Substrings
+      - Regex
+  - Terms can be grouped into lists to make it easier to manage and organize
+    - Can be shared with teammates
+    - Can be organized based on case type
+    - Saved across cases
+  - Exact Match vs substring
+    - Exact matches
+      - &quot;Horse&quot; matches &quot;Horse&quot; but not &quot;Horses&quot;
+    - Substring match
+      - &quot;Horse&quot; matches &quot;Horses&quot;
+    - Exact match is default
+      - Fastest in Autopsy
+  - Predefined regex
+    - Autopsy does have some predefined regex but produce false positives
+      - US Phone numbers
+      - IP Addresses
+      - Email
+      - URL
+      - Credit card
+    - Post processing Luhn validation is performed on credit card numbers
+  - When searching is performed
+    - Two ways
+      - Specify known terms when running ingest on data source
+        - Terms related to case type or terms already known about given case
+      - Using search box when in the main UI (ad-hoc)
+        - Terms that come up during investigation
+  - Periodic Searching
+    - Keywords specified during ingest are periodically searched for
+      - Unique to Autopsy
+    - By default, Autopsy will save the index every 5 minutes and perform a search
+      - It will increase this duration as the index gets bigger
+    - This ensures you quickly get keyword hits on user content
+      - Top priority for file scheduling
+  - Ad-hoc searching
+    - Term for searching at any other time
+    - Use the search box in the upper right
+    - Options for exact match, substring, or regex
+    - Can restrict data sources
+    - Can choose to not save results as artifacts
+    - Results in new viewer
+  - Where to find results
+    - Ingest module search results in the tree
+    - Organized yb lists
+    - Ad-hoc queries in &quot;Single&quot; nodes
+  - Viewing results
+    - Table has columns for keyword, preview, and path to file
+  - Viewing Individual File
+    - Hits in document are highlighted
+    - Arrows allow for navigation
+  - Viewing Files
+    - Broken up into pages if too big
+  - Analyst Shortcut
+    - Like with hash sets, you want to look at files nearby the files with keyword hits
+    - Use View File in Directory
+  - Making Keyword Lists
+    - Tools \&gt; Options \&gt; Keyword Search
+    - Choose New List and enter name
+    - New Keywords button to add keywords
+      - All need to be the same type
+      - List can have all types, but when entering all types need to be entered separately
+  - Export Lists
+    - Exported in XML
+    - Press Export List Button
+  - Import Lists
+    - Press Import List
+    - Choose XML file
+- Conclusion
+  - Keyword search module responsible for adding text from files into the keyword index
+  - One index per case
+  - Index can be periodically searched during ingest or after
+  - Index can be searched for exact terms, substrings, or regex
+
+
+### Section 10: Correlation Engine Module
+
+- Goal: Outline the features of the Correlation Engine Module
+  - Review of Central Repo
+  - Adding data to the central repo
+  - Getting data out of the central repo
+- Correlation Engine Module
+  - Queries the Central Repo to see if items in the current case were seen before
+    - Why: To correlate this case with past cases and flag previous notables
+  - Adds data to the Central Repo about the current case
+    - Why: To make future correlations
+  - Configurations:
+    - What types to store
+    - If it generates alerts
+- Review: What is the Central Repository
+  - Database that stores data from past cases
+    - MD5 Hashes
+    - Comments
+    - Wifi SSIDs
+    - Etc
+  - Why is it needed?
+    - Easily access important past information
+    - Autopsy typically has case-specific databases
+      - Keeps databases smaller and easier to manage
+      - Allows for archival
+- How it works
+  - The module gets data from other modules
+  - It queries the Central Repo to see if they previously occurred
+  - It inserts the new data into the Central Repo
+- Data Types
+  - What data types can be correlated
+    - MD5 Values - From files
+    - Domain names - From web artifacts
+    - Email addresses - From emails, keyword hits, contacts, etc.
+    - Phone numbers - Message logs, contact books, call logs
+    - USB device IDs - From registry parsing
+    - Wifi SSIDs - Registry parsing
+- What gets stored?
+  - For each data type, it stores:
+    - Value
+    - Case
+    - Data course
+    - File path
+    - User-supplied comment
+    - Notable status
+  - There is one row in the repo for every instance of a property
+- Alerting
+  - If a property is previously seen, an alert may be generated
+    - Files will be flagged if tagged as notable in the past
+  - USB devices will always be flagged if previously seen
+- Seeing Previous Instances
+  - Other Instances content viewer in lower right hand corner
+  - If an item is selected in UI, it will show this
+- Conclusion
+  - Module responsible for adding data to central repo
+  - Does not extract or calculate data
+  - Can alert for previously seen files
+
+
+### Section 11: Android Analyzer Module
+
+- Goal: Outline basics feature of Android Analyzer
+- What does it do?
+  - Locate SQLite databases and files from Android and 3rd party apps
+  - Parse databases
+  - Adds results to blackboard
+  - Ever expanding module
+- Supported Inputs
+  - Must acquire with another tool
+  - Most physical acquisitions supported
+    - Some older Androids do not have a volume system and Autopsy cannot find file systems
+  - File system dumps (logical) should work
+  - Simply add the data as a data source
+- Data Extracted
+  - Call logs
+  - Contacts
+  - Messages
+  - Browsers
+  - File transfer
+  - Geo
+  - Android installed apps
+- Basic Interface
+  - Looks just like a hard drive in the tree
+  - Volume numbers are just larger
+- Artifacts Created
+  - Call logs
+  - Messages
+  - Contacts
+  - Web history, cookies, bookmarks, and downloads
+  - GPS points
+  - Installed apps
+- Conclusion
+  - Module knows about Android core data and 3rd party apps
+  - Extracts messaging, web, and communication data
+  - Constantly evolving module
+
+Section 12: Timeline Interface
+
+- Goal: Outline the features of the timeline graphical interface
+  - What it displays
+    - Counts view
+    - Details view
+    - List view
+- Timeline Feature
+  - What is it?
+    - Allows you to graphically view activity on system
+  - Why use it?
+    - Answer time-based questions
+      - When the system was used
+      - What happened at a given time
+      - What happened before or after a certain event
+  - Developed with funding from DHS S&amp;T
+- Timeline Details
+  - Visualization tool
+  - Relies on other modules to extract timestamps
+    - File time when data source added
+    - Web activity from recent activity
+    - Exif, Plaso, Android, etc.
+  - Interface supports several visualization methods
+- Layout
+  - Left is filters
+    - Decide what to display
+  - Right is Events
+    - Displaying data
+  - Filters and content
+- Timeline Views
+  - Three views
+    - Counts
+      - Bar chart view to show how many events occurred
+      - Details show specific events clustered to prevent overload
+      - List show all events in order in a basic table
+- Counts View
+  - Used to answer questions about how many events occurred at a given time
+  - Uses bar charts to show this
+  - Default scale is not linear
+  - Navigating
+    - Double click on each bar to change the range of the bar
+    - Starts at years, then months, then days
+    - Has history buttons on left side
+    - You will want details about what happened…
+- Details View
+  - Answers questions about what events occurred
+  - Can use same filters and time ranges as Counts View
+  - Clustered events together to prevent data overload
+  - Each cluster can be expanded or collapsed as needed
+  - Expanding a cluster
+    - When you want more details about a cluster, expand with +/- buttons
+  - Hide a cluster
+    - Use the eye icons
+  - Pin a cluster
+    - Use the pin buttons that look like Google Map markers
+  - Place Markers
+    - If you are scrolling and lose track you can use place markers
+    - Drag a place marker to any place you want
+- List view
+  - Basic table form of details
+  - Same zooming and filtering capabilities
+  - Selecting an item allows you to view its contents
+  - Not as fancy but gets job done
+- Opening the timeline
+  - Toolbar button
+  - Right click an item and choose View In Timeline
+- Conclusion
+  - Allows you to answer time based questions
+  - Relies on other modules
+  - Charts for different reasons
+
+Section 13: Image Gallery
+
+- Goal: Outline features of Image Gallery
+  - How it works
+  - Law Enforcement Bundle
+- Image Gallery Feature
+  - What is it?
+    - Allows you to more easily review sets of images and video
+  - When do you use it?
+    - Child exploitation
+    - Propaganda images
+  - Developed with funding from DHS S&amp;T
+- Details
+  - Displays images organized by folder
+    - No infinite scroll bar of thumbnails
+  - Folders are displayed once contents have gone through the ingest modules
+    - Needs file type, hash, and exif information
+  - Folders are prioritized based on
+    - Density of hash hits
+    - Numbers of images in folder
+- Layout
+  - Folder tree - Left
+    - Shows group that you are displaying is in the system
+  - File categorization - Bottom left
+    - What you&#39;re tagging it as
+  - Current group - Middle
+    - Shows currently displaying
+  - Right - More details on specific image
+- Image Borders
+  - Signify what is known about an image
+    - Purple dashed - hash hit
+    - Other colors with solid line for tagging or categorization
+- Typical Usage
+  - Ingest disk image with hash databases with exif database and modules
+  - Open tools \&gt; Image Gallery
+  - Review first folder of files
+    - Categorize or tag individual files
+    - Categorize or tag entire group
+  - Use tree on left to navigate around interesting folders
+  - Press Next Unseen Group until all groups are reviewed
+- Law Enforcement Bundle
+  - Free add-on
+  - C4ALL and Project Vic databases accessible
+- Project Vic Integration
+  - Populates Autopsy SQLite databases based on data in Project Vic OData files
+    - Cloud service that provides hash values of child exploitation images
+  - Creates on SQLite database per category
+  - Configuration:
+    - Set a folder to store the SQLite databases
+    - Import OData files as Project Vic client is updated
+- C4ALL
+  - Store images about child exploitation in this service
+  - Creates new ingest module that looks up hash values up in central databases
+  - Database not provided - module just talks to the service
+  - Marks files as hash hits
+  - Configuration
+    - Enter location and credentials for central database
+- Conclusion
+  - Image gallery is a GI that lets you see images and videos organized by folder
+  - Focused on showing you the most relevant files ASAP
+  - Law Enforcement Bundle available
+
+### Section 14: Communications Interface
+
+- Goal: Outline the basic features of Communications Interface
+  - What it displays
+  - Basic terminology
+  - How to use interface
+- What does it do?
+  - Provides a more powerful way of viewing communication related data
+    - Oriented around accounts and not data types
+  - Examples
+    - Filters accounts by types and communications dates
+    - Shows messages and data for selected account
+- Terminology
+  - Account: An address that people use to refer to someone/something
+    - Have a type
+    - Have an identifier
+  - Relationship: When two accounts communicate or know about each other
+    - Sending a message
+    - Having an account ID in contact book
+- Device Account
+  - Special account created for each data source to represent the physical device when we do not have a better account ID
+    - Often used to defined a relationship for call logs and contact books on a phone
+- What Does it Show?
+  - Data extracted from other modules
+    - Android Analyzer
+    - Email
+  - It is account oriented
+    - You first pick an account and then see all activity
+  - Relationship-based
+    - Only accounts with a relationship shown
+    - Random email addresses found in a file are not shown
+- Step 1
+  - Pick filters
+  - Account types
+  - Date Range
+- Step 2
+  - Review and sort accounts
+    - Accounts that meet filter criteria are shown
+    - By default are sorted by number of messages found in case and relationship numbers
+- Step 3
+  - Review relationships with account
+    - Once you select an account, you can see associated data items
+      - Messages and call logs
+      - Contact book entries
+    - Summary also shows files and past cases that reference the account
+- Messages Tab
+  - Shows all messages to and from account
+  - Organizes by thread
+- Call Log Tab
+  - Shows you inbound and outbound calls associated with the selected account
+- Contacts Tab
+  - Shows contacts that contain the account
+  - Shows contacts that belong to the account
+- Normal Operations
+  - Within the UI, you can right click and have the same options to tag, view in timeline, etc
+- Conclusion
+  - Communications UI is focused on identifying relationships and relevant accounts
+  - Relies on Email and Android modules
+  - Filter by dates and account types
+
+### Section 15: Tagging, Commenting, and Reporting
+
+- Goal: Outline the concepts associated with tagging and reports
+  - Creating tags
+  - Adding comments
+  - Generating various report types to export
+  - Creating a portal case with a subset of your data
+- Tagging
+  - What is it?
+    - Allows you to make a reference to a file or object
+    - Allows you to make a comment
+    - Highlight a specific part of a picture
+  - Why use it?
+    - Find files later
+    - Identify bad files and want to include in report
+- Tag Name
+  - You can create arbitrary tag names
+    - Comes with Bookmark, Uncategorized, Child exploitation tags specify if illegal, non-illegal, animation, and Evidence
+  - Autopsy remembers your names from previous cases
+  - Make them by right clicking the file
+  - Specify if a tag is for notable items or not
+- Creating a tag name
+  - Create a tag dialogue
+    - Tag name
+    - Description
+    - Tag if notable or not
+  - Right click to choose an existing tag or create a new one
+- Tagging a result
+  - Results are associated with a file
+  - When you view a result, you have a choice to tag:
+    - The result
+    - The file
+  - The final report will focus on either the result or file
+- Tagging file associated with Result
+  - Tag the keyword hit result if the keyword is very important
+  - Tag the file if you are more interested in the file that you found from keyword searching and the keyword is not relevant anymore
+- Tagging a Result
+  - Both options are shown for result entries
+- Tagging a picture
+  - Can tag specific region of an image
+  - Put a box around a region
+  - When viewing a picture, click Tags Menu \&gt; Create \&gt; Draw box where you want
+  - Saves coordinates of box
+- Viewing Tags
+  - Available in the tree
+- Deleting a Tag
+  - Right click on the file \&gt; Delete Tag(s)
+- Tags and Examiners
+  - Tags are associated with examiner who made them
+    - Can see who made them
+  - You can hide tags that are not yours in the Options panel
+- Central Repo Updating
+  - If the Central Repo is enabled, when you tag a file as Notable, it will store the tagging
+  - Alerts can be generated in the future when that file is seen again if the Correlation Engine ingest module is enabled
+- Comments
+  - Allow you to make notes about why you tagged an item
+    - Will be shown in reports
+    - Can be saved in the Central Repo
+  - To comment on a file, choose Tag and Comment
+- Storing Comments in Central Repo
+  - Examiners can store comments about a file in the Central Repository
+- Seeing Comments
+  - Rows in table have comment icon - Yellow notepad
+  - Comments are in Annotations Viewer
+- Reporting
+  - What does it do?
+    - Makes a report that you can send to others or use in other report formats
+    - Extensible framework
+    - Comes with
+      - HTML and Excel results
+        - Results and blackboard artifacts
+      - Text file (Each file and metadata)
+      - KML File (Google Earth)
+      - Added Tagged Files to Hash set
+      - Portable case
+  - When to use it?
+    - At end of investigation
+    - Generate Report button
+    - HTML report for others
+    - Excel report to copy and paste into another report
+    - Share subset of results with another user
+  - HTML/Excel reports
+    - Document the analysis results and tagged items
+    - Two modes
+      - Report on all items
+      - Report items with specific tags
+    - Specify Header/Footer
+      - Can specify sharing restrictions with headers and footers
+    - HTML
+      - Not optimized for printing
+      - Web interface
+    - Adding Agency Logo
+      - Specify Logo in Options Panel
+      - Logo shown at top
+    - Excel Report
+      - Same data as HTML but one data type per worksheet
+    - File Reports
+      - Show what files are in the case
+      - One line per file
+      - Columns for metadata
+      - Can choose which columns
+      - Good for paper cases
+    - KML Report
+      - Generates KML file with geolocation artifacts
+      - Includes thumbnail of Exif images
+      - Make a map basically
+    - Updating Hash Sets
+      - You can add all of your final tagged files to a hash set
+      - Use the Save Tagged Hashes Report module
+    - Portable Case
+      - A Portable Cse is Autopsy case that includes only a subset of the data from original case
+        - Tagged files
+        - Files with Interesting Item hits
+      - It is self contained
+        - Has own SQLite database
+        - All files are located in the case folder
+      - Can be shared with any users for review or assistance
+    - Portable Case Settings
+      - Choose what gets added to the case
+      - Choose to compress/split into small chunks
+    - Opening a Portable Case
+      - Use a normal version of Autopsy
+      - If the case is not packaged, open as a normal case
+      - If packaged
+        - Choose Unpack and Open Portable Case
+          - Will extract the ZIP
+          - Use this version of the case
+    - Using a Portable Case
+      - Once open, just like a normal case
+      - Can do whatever just less data
+    - Accessing Reports
+      - After they are generated, you will get a link to them
+      - Reports are also in Reports Section at bottom of the tree
+        - Other ingest modules may output to here
+  - Conclusion
+    - Tags are used to mark files for final reports
+    - Comments can be added to item and stored at case or Central Repo level
+    - Various forms of report formats
+    - Portable cases let you share a subset of case and investigate like normal
+
+### Section 16: 3rd Party Modules
+
+- Goal: Show how to install 3rd Party modules
+- Types of Modules
+  - Autopsy was written to be a platform for plugin modules
+  - We&#39;ve seen everage places where other developers can add functionality
+    - Ingest modules
+    - Content viewer
+    - Report modules
+  - There are others too
+    - Data source processors
+    - Machine translation
+- Finding Modules
+  - A GitHub repo exists to list publicly available modules
+    - [http://github.com/sleuthkit/autopsy\_addon\_modules](http://github.com/sleuthkit/autopsy_addon_modules)
+- Module Concepts
+  - Officially, modules may only work on a given major version of Autopsy
+  - In practice, we dont break backward compatibility and modules should keep working
+  - Modules can be written in
+    - Java (More powerful but harder to read)
+    - Python (Easier to read, less powerful)
+- Java Modules
+  - Will have .nbm extensions
+    - NetBean Module files
+    - They contain several Autopsy modules
+    - NetBeans allows these modules to be auto-updated and downloaded
+  - These modules can verify they are being installed to the correct version of Autopsy
+  - Installing
+    - Open wizard Tools \&gt; Plugins Menu
+    - Download Tab
+    - Choose Add Plugins and select nbm file
+    - Press install and follow wizard
+  - List of Installed Java Modules
+    - In Installed tab
+- Python Modules
+  - Are a folder that contain one or more .py files
+  - Python modules do not verify versions
+  - All Python modules need to be copied as subfolders in a central location
+  - Only ingest and report modules can be written in Python
+  - Installation
+    - If module was shipped as a ZIP, extract to a folder
+    - Open Python modules folder
+    - Copy the module folder into the plugins folder
+    - Tools \&gt; Python Plugins
+    - Python folder to copy modules to C:\Users\user\AppData\Roaming\autopsy\pythong\_modules
+  - Conclusion
+    - Installing 3rd Party modules is easy
+    - Java and Python different installations
+    - GitHub repo for new modules
+
+### Section 17: Conclusion
+
+- General workflow
+
+1. Create case
+2. Add data source
+3. Configure keywords that are case relevant
+4. Run ingest with all relevant modules
+5. Start to review data as it comes in
+6. Update keywords as more relevant terms are found
+7. Tag files of interest
+8. Generate report
