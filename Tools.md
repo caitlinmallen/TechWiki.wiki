@@ -93,7 +93,7 @@ Some options:\
 * --years, -y: Add all years from 1990 to present at the start and end 
 ### Hydra
 Hydra is a login cracker that supports numerous protocols to attack.\
-**Syntax:** hydra  hydra [[[-l LOGIN |-L FILE] [-p PASS|-P FILE]] | [-C FILE]] [-e nsr] [-o FILE] [-t TASKS] [-M FILE [-T TASKS]] [-w TIME] [-W TIME] [-f] [-s PORT] [-x MIN:MAX:CHARSET] [-SuvV46] [service://server[:PORT][/OPT]]
+**Syntax:** hydra  hydra [[-l LOGIN |-L FILE] [-p PASS|-P FILE]] | [-C FILE]] [-e nsr] [-o FILE] [-t TASKS] [-M FILE [-T TASKS]] [-w TIME] [-W TIME] [-f] [-s PORT] [-x MIN:MAX:CHARSET] [-SuvV46] [service://server[:PORT][/OPT]]
 ### Medusa
 A brute forcer\
 **Syntax:** [-h host|-H file] [-u username|-U file] [-p password|-P file]
