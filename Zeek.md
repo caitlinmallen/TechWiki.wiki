@@ -24,13 +24,48 @@
   * Configure the monitored environment 
 * $PREFIX/etc/broctl.cfg
   * Configure the email address to receive messages and a desired log archival frequency 
-## Configurations for CentOS
-* Download Zeek
+## Configurations for CentOS shipping to Splunk
+* Download Zeek\
 `cd /etc/yum.repos.d/`\
 `wget https://download.opensuse.org/repositories/security:zeek/CentOS_8/security:zeek.repo`\
 `yum install zeek`
-* Locate the **node.cfg** file, use the following configuration as an example of what to do:
-``
+* Locate the **node.cfg** file, use the following configuration as an example of what to do:\
+`#Below is an example of a clustered configuration. If you use this, remove the [zeek] node above.`\
+`[logger]`\
+`type=logger`\
+`host=hostname`\
+`#`\
+`[manager]`\
+`type=manager`\
+`host=hostname`\
+`#`\
+`[proxy-1]`\
+`type=proxy`\
+`host=hostname`\
+`#`\
+`[worker-1]`\
+`type=worker`\
+`host=hostname`\
+`interface=eth0`\
+`#`\
+`[worker-2]`\
+`type=logger`\
+`host=hostname`\
+`interface=ens192`
+
+* Open **networks.cfg** have have a similar entry for your environment \
+`#List of local networks in CIDR notation, optionally followed by a descriptive tag`\
+`#For example, "10.0.0.0/8" or "fe80::/64 are valid prefixes`\
+`172.16.19.0/29        HOST-SEGMENT`\
+`10.1.110.0/24         HOST-SEGMENT`
+* In **local.zeek** located in /otp/zeek/share/zeek/site/local.zeek we need to adjust the file to ship logs in JSON format. Add the following to a line about JSON or at the bottom\
+`@load policy/tuning/json-logs`
+* In opt/zeek/etc/zeekctl configure the retention policy if necessary in the **LogRotationInterval* line
+* Add /opt/zeek/bin to your PATH variable 
+* Type `zeekctl` and enter the ZeekControl menu 
+* Once in the menu, enter deploy and then once started, check the status using status
+* Open port 997 in the firewall permanently 
+* Go to your Splunk instance on your Windows host, _Settings_ -> _Forwarding and Receiving_ and then under _Receiving Data_ click _Add New_ and add a TCP receiver on port 997 
 
 ### How to deploy
 **BroControl**
