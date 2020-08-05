@@ -107,6 +107,19 @@ A cracking tool\
 Some options: 
 * -U: Username list file
 * -P: Password list file 
+### Metasploit
+Used to exploit remote machines for the sake of penetration testing or demos of vulnerabilities. Delivers a payload to a machine to exploit a vulnerability and gain access. \ 
+**How to use** 
+* Execute: `msfconsole` in the Kali terminal to bring up the Metasploit console 
+* Run a a port scan against your target or target network in Metasploit with `nmap [OPTIONS] [TARGET]`
+* Search for vulnerabilities to use based off open ports and services. Use `searc [KEYWORD]` to find modules 
+* Once you find a module, `use [ENTIRE PATH OF THE MODULE]`
+* Use `show options` to show what you can set with `set [OPTION] [WHAT TO SET AS]`
+* Can also deliver different payloads 
+* Once ready, `exploit` and see what happens 
+### John the Ripper
+You will need a copy of a password hash file to use John, John is able to "unshadow" passwords\ 
+**Syntax:** ./john.exe [PASSWORD FILE] and ./john.exe --show passwordfile 
 ### BeEF
 Short for the Browser Exploitation Framework. This is a web app penetration testing tool that is able to test client-side attack vectors.\
 BeEF hooks onto one or multiple web browsers for the application to launch directed command modules. Each browser has different security contexts and may provide different unique attack vectors.\
