@@ -24,8 +24,16 @@
   * Configure the monitored environment 
 * $PREFIX/etc/broctl.cfg
   * Configure the email address to receive messages and a desired log archival frequency 
+## Configurations for CentOS
+* Download Zeek
+`cd /etc/yum.repos.d/`\
+`wget https://download.opensuse.org/repositories/security:zeek/CentOS_8/security:zeek.repo`\
+`yum install zeek`
+* Locate the **node.cfg** file, use the following configuration as an example of what to do:
+``
+
 ### How to deploy
-**BroControl **
+**BroControl**
 * Command usage 
   * broctl > Starts Bro/Zeek
 * [BroContro] > install
