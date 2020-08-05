@@ -72,11 +72,41 @@ Open Vulnerability Assessment System is a framework for several services and too
   * Tasks -> Add New Task 
    * Name, targets, scan config, save and run 
 ## Exploitation 
-### CEWL
+### CeWL
+The Custom Word List Generator (CeWL) creates custom wordlists by crawling and collecting unique words. This is an easy to use app that can help pull potential passwords from bios, contact info, etc.\
+By default, it sticks to the targeted site and will go 2 links in but this behavior can be changed.\
+**Syntax:** cewl [OPTIONS] <url\
+Some options:\
+* -m, --min_word_length: Minimum word length, default is 3 
+* -w,-write: Write the output to a file 
+* --with-numbers: Use words with numbers as well 
+* -e, --email: Use email addresses as well 
 ### Rsmangler
+Used with a wordlist, this "mangles" the wordlist to manipulate it in ways similar to John the Ripper. The difference is that it will take the input words and  generate all permutations and acronyms of the words in the order they appear before doing other mangling.\
+**Syntax:** rsmangler --file wordlist.txt 
+Some options:\ 
+* -f, --file: Input the file to mangle 
+* -o, --output: The file to output to 
+* -x, --max: Max word length 
+* -m, -min: Minimum word length 
+* -- leet, -t: Leet speak 
+* --years, -y: Add all years from 1990 to present at the start and end 
 ### Hydra
+Hydra is a login cracker that supports numerous protocols to attack.\
+**Syntax:** hydra  hydra [[[-l LOGIN|-L FILE] [-p PASS|-P FILE]] | [-C FILE]] [-e nsr] [-o FILE] [-t TASKS] [-M FILE [-T TASKS]] [-w TIME] [-W TIME] [-f] [-s PORT] [-x MIN:MAX:CHARSET] [-SuvV46] [service://server[:PORT][/OPT]]
 ### Medusa
+A brute forcer\
+**Syntax:** [-h host|-H file] [-u username|-U file] [-p password|-P file]
+Some options: 
+* -H: File with target hostnames or IPs 
+* -p: Password to test
+* -U: Username list file to test
 ### Ncrack
+A cracking tool\
+**Syntax:** ncrack [OPTIONS] [TARGET SPECIFICATIONS]
+Some options: 
+* -U: Username list file
+* -P: Password list file 
 ### BeEF
 Short for the Browser Exploitation Framework. This is a web app penetration testing tool that is able to test client-side attack vectors.\
 BeEF hooks onto one or multiple web browsers for the application to launch directed command modules. Each browser has different security contexts and may provide different unique attack vectors.\
