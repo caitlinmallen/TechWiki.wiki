@@ -25,6 +25,7 @@
 * $PREFIX/etc/broctl.cfg
   * Configure the email address to receive messages and a desired log archival frequency 
 ## Configurations for CentOS shipping to Splunk
+### Preliminary Zeek Setup
 * Download Zeek\
 `cd /etc/yum.repos.d/`\
 `wget https://download.opensuse.org/repositories/security:zeek/CentOS_8/security:zeek.repo`\
@@ -65,9 +66,105 @@
 * Type `zeekctl` and enter the ZeekControl menu 
 * Once in the menu, enter deploy and then once started, check the status using status
 * Open port 997 in the firewall permanently 
-* Go to your Splunk instance on your Windows host, _Settings_ -> _Forwarding and Receiving_ and then under _Receiving Data_ click _Add New_ and add a TCP receiver on port 997 
+* Go to your Splunk instance on your Windows host, _Settings_ -> _Forwarding and Receiving_ and then under _Receiving Data_ click _Add New_ and add a TCP receiver on port 997
+### Installing Corelight for Splunk 
+* Download Corelight from Splunkbase then go to _Apps_ -> _Manage Apps_ -> _Install app from file_
+* Upload the Corelight app
+### Create New Index 
+* Create a new Index called "zeek" in _Settings_ -> _Event Types_ and filter for Corelight for Splunk 
+* Click on the entry labeled _corelight_idx_ and change the search from _index=main_ to _index=zeek_ and click Save
+* Corelight should appear in the app menu but be empty
 
-### How to deploy
+### Shipping Logs to Zeek
+* On the Zeek box, download the Universal Splunk Forwarder (You will need to go to the Splunk website to get the wget command for the UF)
+* Download .deb for Debian, .rpm for CentOS
+* Next, locate _inputs.cfg_ in /opt/splunkforwarder/etc/system/local 
+* Open and because we are using Corelight, the sourcetype must begin with corelight instead of zeek, ex. corelight_conn 
+[default]\
+\
+`host = sensor`\
+`[monitor:///opt/zeek/logs/current/conn.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_conn`\
+\
+`[monitor:///opt/zeek/logs/current/dns.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_dns`\
+\
+`[monitor:///opt/zeek/logs/current/software.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_software`\
+\
+`[monitor:///opt/zeek/logs/current/smtp.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_smtp`\
+\
+`[monitor:///opt/zeek/logs/current/ssl.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_ssl`\
+\
+`[monitor:///opt/zeek/logs/current/ssh.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_ssh`\
+\
+`[monitor:///opt/zeek/logs/current/x509.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_x509`\
+\
+`[monitor:///opt/zeek/logs/current/ftp.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_ftp`\
+\
+`[monitor:///opt/zeek/logs/current/http.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_http`\
+\
+`[monitor:///opt/zeek/logs/current/rdp.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_rdp`\
+\
+`[monitor:///opt/zeek/logs/current/smb\_files.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_smb\_files`\
+\
+`[monitor:///opt/zeek/logs/current/smb\_mapping.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_smb\_mapping`\
+\
+`[monitor:///opt/zeek/logs/current/snmp.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_snmp`\
+\
+`[monitor:///opt/zeek/logs/current/sip.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_sip`\
+\
+`[monitor:///opt/zeek/logs/current/files.log]`\
+`\_TCP\_ROUTING = \*`\
+`index = zeek`\
+`sourcetype = zeek\_files`\
+* In _limits.conf_ set the maxKBps to 0
+* Go into /opt/splunkforwarder/bin and ./splunk start --accept-license and set the forwarder username and password 
+* Then ./splunk status and confirm 
+* Then ./splunk add forwarder-server _splunk_ip_:9997 
+* Check this is working by ./splunk list forwarder-server and verify in /opt/splunkforwarder/etc/system/local/outputs.conf that the output server is there 
+* If working, it should be listed as an Active Forwarder with ./splunk list forwarder-server  
+* In Corelight, confirm there is data in _Security Workflow_ -> _Log Hunting_, if data is not showing up, list from the oldest ingested data to the present 
+## Using Zeek
 **BroControl**
 * Command usage 
   * broctl > Starts Bro/Zeek
