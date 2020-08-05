@@ -118,7 +118,7 @@ Used to exploit remote machines for the sake of penetration testing or demos of 
 * Can also deliver different payloads 
 * Once ready, `exploit` and see what happens 
 ### John the Ripper
-You will need a copy of a password hash file to use John, John is able to "unshadow" passwords\ 
+You will need a copy of a password hash file to use John, John is able to "unshadow" passwords.\
 **Syntax:** ./john.exe [PASSWORD FILE] and ./john.exe --show passwordfile 
 ### BeEF
 Short for the Browser Exploitation Framework. This is a web app penetration testing tool that is able to test client-side attack vectors.\
