@@ -8,4 +8,5 @@ Browse to different sections of the Wiki by using the sidebar or the links below
 [Network Design](https://github.com/caitlinmallen/TechWiki/wiki/Network-Design)\
 [Penetration Testing & Ethical Hacking](https://github.com/caitlinmallen/TechWiki/wiki/Penetration-Testing-&-Ethical-Hacking)\
 [Network Forensics & Threat Hunting](https://github.com/caitlinmallen/TechWiki/wiki/Network-Forensics-and-Threat-Hunting)\
+[Intro to Digital Forensics Analysis](https://github.com/caitlinmallen/TechWiki/wiki/Intro-to-Digital-Forensics-Analysis)\
 [Linux Command Cheat Sheet](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet)
