@@ -35,8 +35,8 @@
   * whoami - Find out current user
 * Redirection Operators 
   * | - Output serves as input to next in the pipeline
-  * > - Overwrite a file
-  * >> - Append a file
+  * ">" - Overwrite a file
+  * ">>" - Append a file
 * Superuser 
   * sudo - Use sudoer privilege 
   * su - Switch from one account to the other or to just root
