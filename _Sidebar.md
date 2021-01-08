@@ -95,7 +95,8 @@
   [Persistence Mechanisms](https://github.com/caitlinmallen/TechWiki/wiki/Persistence-Mechanisms)\
   [Memory Forensics](https://github.com/caitlinmallen/TechWiki/wiki/Memory-Forensics)\
   [Privilege Escalation](https://github.com/caitlinmallen/TechWiki/wiki/Privilege-Escalation)\
-  [Process Hollowing](https://github.com/caitlinmallen/TechWiki/wiki/Process-Hollowing)
+  [Process Hollowing](https://github.com/caitlinmallen/TechWiki/wiki/Process-Hollowing)\
+  [YARA and IOCs](https://github.com/caitlinmallen/TechWiki/wiki/YARA-and-IOCs)
 
 </details>
 <details>
