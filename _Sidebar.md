@@ -90,7 +90,8 @@
   [Malware Overview](https://github.com/caitlinmallen/TechWiki/wiki/Malware-Overview)\
   [Portable Executables](https://github.com/caitlinmallen/TechWiki/wiki/Portable-Executables)\
   [Static Analysis](https://github.com/caitlinmallen/TechWiki/wiki/Static-Analysis)\
-  [Persistence Mechanisms](https://github.com/caitlinmallen/TechWiki/wiki/Persistence-Mechanisms)
+  [Persistence Mechanisms](https://github.com/caitlinmallen/TechWiki/wiki/Persistence-Mechanisms)\
+  [Memory Forensics](https://github.com/caitlinmallen/TechWiki/wiki/Memory-Forensics)
 
 </details>
 <details>
