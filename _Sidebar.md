@@ -63,7 +63,8 @@
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Network-Forensics-and-Threat-Hunting">Network Forensics & Threat Hunting</a>
 </summary>
 
-   [Intro to Netforensics and Threat Hunting](https://github.com/caitlinmallen/TechWiki/wiki/Introduction-to-Network-Forensics-and-Threat-Hunting)
+   [Intro to Netforensics and Threat Hunting](https://github.com/caitlinmallen/TechWiki/wiki/Introduction-to-Network-Forensics-and-Threat-Hunting)\
+   [Introduction to Malware Analysis](https://github.com/caitlinmallen/TechWiki/wiki/Introduction-to-Malware-Analysis)
 
 </details>
 
