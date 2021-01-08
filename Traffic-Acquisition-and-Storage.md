@@ -1,0 +1,63 @@
+# Traffic Acquisition and Storage
+
+- Where, What, and How much?
+- Traffic Acquisition
+  - CIRTs decide what type of traffic is to be monitored
+  - CIRTs decide the location on the network to collect network traffic \&lt;- first NSM sensor
+  - Understand network traffic flow
+- NSM Locations
+  - No direct answer
+  - Traffic flow to be monitored influences the location to install the NSM
+  - Goals to identify computers and apps that might be compromised
+- Traffic Activity of interests
+  - LAN to WAN
+  - LAN to DMZ
+  - WiFi to DMZ
+- Importance of Network Addressing
+  - Very important when setting NSM
+  - Issues to keep in mind
+    - Network blocks
+    - IP addresses assigned
+    - Network devices used and how they see and change IP addresses
+    - Address translations
+- Physical Access to Traffic
+  - Two main options
+    - Use features provided by existing network devices
+    - Add network devices
+  - Other options
+
+      - Directly from network device
+      - Client computer
+      - Server
+- Option 1: Using switches
+  - Enabling the switch to send copies of traffic to an unused port \&lt;- Sensor plugged in here
+  - Featured called
+    - Switched Port Analyzer (SPAN) – Cisco
+    - Port Mirroring – Dell and Juniper
+- Option 2: Using network taps
+  - Adding new hardware to the network
+- NSM Platform Specs
+  - Large amounts of hard disk space
+  - Min 4GB of RAM
+  - Plus extra at least GB of RAM for every interface connected to a SPAN port or network tap
+  - One CPU core for every monitored interface
+  - Multiple network interfaces
+- Traffic storage
+  - Hardest decision
+    - Budget
+      - Max disk drive
+      - Max RAM
+    - Type of Data stored
+    - Types of logs
+  - Use the Richard Bijtlich formula
+    - HD Storage for day = Average network utilization in Mbps x 1 byte/8 bits x 60 seconds/minutes x 60 minutes/hour x 24 hours/day
+- Sensor Recommendations
+  - Limit shell access to admin only
+  - Never share or directly login using root
+  - Use secure channels
+  - Sensor accounts must be separate than normal IT accounts
+  - Limit sensor exposure
+  - Backup sensor logs
+  - Use private network for the sensor&#39;s management interface
+  - Encrypt the disk if applicable
+  - Create a plan
