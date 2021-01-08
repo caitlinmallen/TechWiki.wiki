@@ -84,6 +84,14 @@
 
 <details>
 <summary>
+<a href="https://github.com/caitlinmallen/TechWiki/wiki/Malware-Analysis">Malware Analysis</a>
+</summary>
+   [Malware Overview](https://github.com/caitlinmallen/TechWiki/wiki/Malware-Overview)\
+   [Portable Executables](https://github.com/caitlinmallen/TechWiki/wiki/Portable-Executables)
+
+</details>
+<details>
+<summary>
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Forensics-Tools">Forensics Tools</a>
 </summary>
 
