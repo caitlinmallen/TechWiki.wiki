@@ -88,7 +88,8 @@
 </summary>
 
   [Malware Overview](https://github.com/caitlinmallen/TechWiki/wiki/Malware-Overview)\
-  [Portable Executables](https://github.com/caitlinmallen/TechWiki/wiki/Portable-Executables)
+  [Portable Executables](https://github.com/caitlinmallen/TechWiki/wiki/Portable-Executables)\
+  [Static Analysis](https://github.com/caitlinmallen/TechWiki/wiki/Static-Analysis)
 
 </details>
 <details>
