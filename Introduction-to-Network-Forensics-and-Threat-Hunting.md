@@ -1,3 +1,59 @@
+# Threat Hunting
+
+- Who is the threat actor?
+  - Two groups
+    - Based on skills
+      - Script kiddie
+      - Hacking professionals
+      - APTs
+    - Based on intentions
+      - Black hat
+      - White hat
+      - Grey hat
+  - Goals
+    - Exploitation
+    - Stealing
+    - Tampering
+    - Denying services
+    - Eavesdropping
+    - Gain access and escalate privileges
+- Tools and Exploits
+  - Usually use legitimate native tools for exploiting systems
+    - Powershell
+    - PsExec
+    - SoftPerfect Network Scanner
+    - ProcDump
+- How to Defend
+  - IDS/IPS
+  - Perform a forensics analysis
+  - Execute standard countermeasures
+  - Threat hunting
+    - Proactive strategies to discover attackers before they do their attack
+- Recommendations
+  - Complex passwords
+  - Avoid management interfaces exposed to the internet
+  - Allow remote access for necessary external services with MFA with necessary privileges only
+  - Regular system audits
+  - Tune security tools to avoid false positives
+  - Powerful audit policy
+  - Monitor and investigate all alerts
+- What is Threat Hunting?
+  - Process to discover the threats or vulnerabilities before actions are performed
+  - Need three basic pieces of info
+    - Data
+    - Baseline of the environment
+    - Threat intelligence
+- Why do we need threat hunting?
+  - Proactively uncover security incidents
+  - Reduced investigation time
+  - Prevented spread of infection or lateral movement through network
+  - Improve the speed of response
+  - Reduced frequency and number of malware infections
+  - Understanding the company&#39;s environment very well
+  - Improve defense system
+  - Forces the company to have specialized, skillful professionals on their team
+  - Reduce damage and overall risks to the company
+  - Reduce false positives
 # Network Security Monitoring
 
 - NSM: Collection, analysis, and escalation of indications and warnings (I&amp;W) to detect and respond to intrusions
