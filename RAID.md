@@ -121,7 +121,7 @@
 - Most common RAID configuration
 - Can handle only the loss of one drive since theres one parity for each block
 
-RAID 6
+### RAID 6
 
 - Fixes the issue of only one disk going bad
 - Adds the capacity to withstand the failure of one disk
