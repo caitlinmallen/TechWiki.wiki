@@ -19,4 +19,3 @@
 - Contents is swapped using either ZwUnmapViewofSection of NtUnmapViewofSection
 - SetThreadContext is used to point to the entrypoint to a new code section that it has written
 - Primary thread does not run until the ResumeThread Function is called
--
