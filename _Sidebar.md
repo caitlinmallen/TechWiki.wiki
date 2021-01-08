@@ -93,7 +93,8 @@
   [Static Analysis](https://github.com/caitlinmallen/TechWiki/wiki/Static-Analysis)\
   [Persistence Mechanisms](https://github.com/caitlinmallen/TechWiki/wiki/Persistence-Mechanisms)\
   [Memory Forensics](https://github.com/caitlinmallen/TechWiki/wiki/Memory-Forensics)\
-  [Privilege Escalation](https://github.com/caitlinmallen/TechWiki/wiki/Privilege-Escalation)
+  [Privilege Escalation](https://github.com/caitlinmallen/TechWiki/wiki/Privilege-Escalation)\
+  [Process Hollowing](https://github.com/caitlinmallen/TechWiki/wiki/Process-Hollowing)
 
 </details>
 <details>
