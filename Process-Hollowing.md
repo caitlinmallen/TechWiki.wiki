@@ -1,0 +1,22 @@
+# Process Hollowing
+
+- Hide malicious processes
+- Another injection method of executing arbitrary code in the address space of a separate live process
+- Occurs by unmapping (hollowing out) legitimate code form memory of the target process and overwriting the memory space of the target process with a malicious executable
+- Goal is to hide the presence of a process and evade the process based defenses
+- Steps
+  - Creates a seemingly innocent process in a suspended state
+  - Unmap the legitimate image and replace the image that will be hidden
+  - Process is then resumed and the entry point of the new image is executed
+- Steps in APIs
+  - CreateProcess
+  - NtUnmapViewofSection
+  - VirtualAllocEx
+  - WriteProcessMemory
+  - SetThreadContext
+  - ResumeThread
+- Process Creation Flag to CREATE\_SUSPENEDED – 0.00000004
+- Contents is swapped using either ZwUnmapViewofSection of NtUnmapViewofSection
+- SetThreadContext is used to point to the entrypoint to a new code section that it has written
+- Primary thread does not run until the ResumeThread Function is called
+-
