@@ -1,0 +1,21 @@
+# Availability and Redundancy
+
+- Risk analysis
+  - Redundancy expensive
+  - Disaster recovery site options
+    - Cold sites – Everything from short-term
+    - Hot sites – More redundancy &amp; more expensive since longer-term
+  - Types of failover
+  - Disaster recovery means
+    - Data – Replication, offsite backup
+    - Networks – High availability
+    - People
+      - Complex issues
+        - Who goes on site to the backup?
+        - In an incident, who actually goes?
+        - Who is critical personnel?
+- Do cloud providers and services fix the problem?
+  - Yes and no
+  - Multi-cloud solutions are becoming a thing
+    - Using a mix of all different services in case of services having down time
+  - Redundant routing
