@@ -1,2 +1,3 @@
 Tech Wiki for SEC-440 Systems Security. This will include links to the repo for configurations as well as any notes taken from classes, project design, etc.\
+[SEC-440 Repository](https://github.com/caitlinmallen/sec440)\
 [Redundancy and Availability](https://github.com/caitlinmallen/TechWiki/wiki/Redundancy-and-Availability)
