@@ -97,8 +97,16 @@
   [Privilege Escalation](https://github.com/caitlinmallen/TechWiki/wiki/Privilege-Escalation)\
   [Process Hollowing](https://github.com/caitlinmallen/TechWiki/wiki/Process-Hollowing)\
   [YARA and IOCs](https://github.com/caitlinmallen/TechWiki/wiki/YARA-and-IOCs)
-
 </details>
+
+<details>
+<summary>
+<a href="https://github.com/caitlinmallen/TechWiki/wiki/Systems-Security">Systems Security</a>
+</summary>
+
+[Redundancy and Availability](https://github.com/caitlinmallen/TechWiki/wiki/Redundancy-and-Availability)
+</details>
+
 <details>
 <summary>
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Forensics-Tools">Forensics Tools</a>
