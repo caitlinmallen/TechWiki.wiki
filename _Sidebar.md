@@ -110,6 +110,13 @@
 
 <details>
 <summary>
+<a href="https://github.com/caitlinmallen/TechWiki/wiki/Operating-System-Forensics"<Operating System Forensics</a>
+</summary>
+
+</details>
+
+<details>
+<summary>
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Forensics-Tools">Forensics Tools</a>
 </summary>
 
