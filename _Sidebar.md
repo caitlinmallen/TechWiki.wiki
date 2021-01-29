@@ -110,7 +110,7 @@
 
 <details>
 <summary>
-<a href="https://github.com/caitlinmallen/TechWiki/wiki/Operating-System-Forensics"<Operating System Forensics</a>
+<a href="https://github.com/caitlinmallen/TechWiki/wiki/Operating-System-Forensics">Operating System Forensics</a>
 </summary>
 
 [Intro to Windows Forensics](https://github.com/caitlinmallen/TechWiki/wiki/Intro-to-Windows-Forensics)
