@@ -113,7 +113,8 @@
 <a href="https://github.com/caitlinmallen/TechWiki/wiki/Operating-System-Forensics">Operating System Forensics</a>
 </summary>
 
-[Intro to Windows Forensics](https://github.com/caitlinmallen/TechWiki/wiki/Intro-to-Windows-Forensics)
+[Intro to Windows Forensics](https://github.com/caitlinmallen/TechWiki/wiki/Intro-to-Windows-Forensics)\
+[Timestamp Basics](https://github.com/caitlinmallen/TechWiki/wiki/Timestamp-Basics)
 </details>
 
 <details>
