@@ -1,0 +1,41 @@
+# Forensics Analysis of Cut, Copy, and Paste Operations
+
+- Windows
+- Created in the future
+  - Downloaded from the Internet
+- Copying a file
+  - Created date – Updated
+  - Modified date – Same
+  - Access date – Updated
+- Modifying/Saving an existing file
+  - Created date – Same
+  - Modified date – Updated
+  - Accessed date – Same
+- Moving a file
+  - Created date – Same
+    - Updated if volume changes
+  - Modified date – Same
+  - Accessed Date – Same
+    - Updated if volume changes
+- Accessing a file
+  - Created date – same
+  - Modified date – same
+  - Accessed date – same
+    - Updated on Windows XP and prior ot non-NTFS volume
+    - If a file is scanned, its considered accessed
+- Entry Modified
+  - Changes for every operation
+    - Creation
+    - Modification
+    - Access
+    - Copy
+    - Move
+    - Rename
+- There are two sets of MACE timestamps
+  - $SI attributes in this class
+  - Created, modified, accessed
+- Accessed Timestamp Caveats
+  - By default, accessed timestamps don&#39;t change in Windows 10 if a file is opened
+  - Can be enabled or disabled in the registry
+    - NtfsDisableLastAccessUpdate
+  - The NTFS file system delays updates to the last access time for a file up to 1 hour after the last access
