@@ -97,7 +97,6 @@ Test SSH to ensure it works on the hosts before moving on.
 In the /etc/ansible/hosts file, append the file to look similar to point Ansible to the right firewalls and right user
 
 ```
-
 [firewalls]
 
 10.0.17.16
@@ -115,7 +114,7 @@ ansible\_user=caitlin
 
 The playbook used can be found [here](https://github.com/caitlinmallen/sec440/blob/main/Network_Redundancy/Project1_playbook.yml), it will feature all commands needed to deploy the firewall. The high-availability configuration is at the bottom. The Ansible vyos\_config module site was incredibly useful and I attempted to use the vyos.vyos.vyos\_config module but had no success. It is important to make sure spacing is correct and &quot;save: yes&quot; is in the playbooks or else the changes will not persist after reboot.
 
-To run the playbook, I used the following command.
+To run the playbook, I used the following command:
 
 ```
 ansible-playbook -i hosts \&lt;playbook\&gt;.yml --verbose
