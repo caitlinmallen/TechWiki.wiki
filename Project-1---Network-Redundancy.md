@@ -116,11 +116,10 @@ The playbook used can be found [here](https://github.com/caitlinmallen/sec440/bl
 
 To run the playbook, I used the following command:
 
-```
-ansible-playbook -i hosts \&lt;playbook\&gt;.yml --verbose
+```ansible-playbook -i hosts \&lt;playbook\&gt;.yml --verbose
 ```
 
-## Tools &amp; Reflections
+## Tools\; Reflections
 
 A tool I liked using to write my firewall rules and easily transfer between my local host and Xubuntu host is Atom. This is a text-editor I have used for Splunk search queries and enjoy the ability to integrate my Github into so I can work from anywhere. This made transferring the playbook back and forth with the limited VM resources easy. I installed this on my Xubuntu host and would pull down my sec440 repo.
 
