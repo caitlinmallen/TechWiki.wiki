@@ -43,15 +43,18 @@ On web01, install using the following:
 
 sudo yum -y install google-authenticator
 
-google-authenticator ```
+google-authenticator 
+``
 
 You can scan the QR code or manually input the key into your Authenticator app and take a photo or note of the backup codes.
 
 In /etc/pam.d/ssh, add the following
 
-``` auth required pam\_unix.so try\_first\_pass
+```
+auth required pam\_unix.so try\_first\_pass
 
-auth required path\_google\_authenticator.so ```
+auth required path\_google\_authenticator.so 
+```
 
 Then uncomment in /etc/ssh/sshd\_config the following:
 
