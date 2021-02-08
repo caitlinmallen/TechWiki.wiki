@@ -17,13 +17,16 @@ Initially, some steps need to be taken to configure the firewalls so Ansible can
 
 Using nmtui, assign the proper gateway, DNS, and IP address. I added a sudo user with the name Caitlin using the following.
 
-``` sudo adduser caitlin
+``` 
+sudo adduser caitlin
 
-Sudo usermod -aG wheel caitlin ```
+sudo usermod -aG wheel caitlin 
+```
 
 I installed HTTP and opened the firewall to allow for port 80 on the host using the following:
 
-``` sudo yum -y update &amp;&amp; sudo yum -y install httpd
+``` 
+sudo yum -y update &amp;&amp; sudo yum -y install httpd
 
 sudo firewall-cmd –add-port=80/tcp –permanent &amp;&amp; sudo firewall-cmd –reload
 
@@ -39,7 +42,8 @@ Google Authenticator is quick to set up on CentOS 7. A one-time code will be req
 
 On web01, install using the following:
 
-``` sudo yum -y install epel-release
+``` 
+sudo yum -y install epel-release
 
 sudo yum -y install google-authenticator
 
@@ -58,13 +62,18 @@ auth required path\_google\_authenticator.so
 
 Then uncomment in /etc/ssh/sshd\_config the following:
 
-``` ChallengeRespomseAuthentication yes ``` and comment the line that says no
+``` 
+ChallengeRespomseAuthentication yes 
+``` 
+Comment the line that says no
 
 Add to the bottom of the configuration file the following as well:
 
-``` Match User \&lt;centOS user\&gt;
+``` 
+Match User centOSuser
 
-AuthenticationMethods keyboard-interactive ```
+AuthenticationMethods keyboard-interactive
+ ```
 
 Restart SSH and attempt to login with SSH.
 
@@ -72,11 +81,16 @@ Restart SSH and attempt to login with SSH.
 
 Ansible was installed on xubuntu-wan using the following:
 
-``` sudo apt update -y &amp;&amp; sudo apt install -y ansible &amp;&amp; sudo apt install -y python3-pip &amp;&amp; sudo pip3 install paramiko```
+``` 
+sudo apt update -y &amp;&amp; sudo apt install -y ansible && sudo apt install -y python3-pip && sudo pip3 install paramiko
+```
 
 Paramiko lets you run tasks with SSH and is needed.
 
-You will need to generate SSH keys and copy them to each firewall, this can be done with ```ssh-keygen``` and then copy them over with ```ssh-copy-id ~/.ssh/id_rsa.pub user@firewall```
+You will need to generate SSH keys and copy them to each firewall, this can be done with ```ssh-keygen``` and then copy them over with 
+```
+ssh-copy-id ~/.ssh/id_rsa.pub user@firewall
+```
 
 Test SSH to ensure it works on the hosts before moving on.
 
@@ -94,7 +108,8 @@ In the /etc/ansible/hosts file, append the file to look similar to point Ansible
 
 ansible\_network\_os=vyos
 
-ansible\_user=caitlin```
+ansible\_user=caitlin
+```
 
 ### Ansible playbook
 
@@ -102,7 +117,9 @@ The playbook used can be found [here](https://github.com/caitlinmallen/sec440/bl
 
 To run the playbook, I used the following command.
 
-```ansible-playbook -i hosts \&lt;playbook\&gt;.yml --verbose```
+```
+ansible-playbook -i hosts \&lt;playbook\&gt;.yml --verbose
+```
 
 ## Tools &amp; Reflections
 
