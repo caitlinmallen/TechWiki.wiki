@@ -105,7 +105,8 @@
 </summary>
 
 [SEC-440 Repository](https://github.com/caitlinmallen/sec440)\
-[Redundancy and Availability](https://github.com/caitlinmallen/TechWiki/wiki/Redundancy-and-Availability)
+[Redundancy and Availability](https://github.com/caitlinmallen/TechWiki/wiki/Redundancy-and-Availability)\
+[Network Redundancy Writeup](https://github.com/caitlinmallen/TechWiki/wiki/Project-1---Network-Redundancy)
 </details>
 
 <details>
