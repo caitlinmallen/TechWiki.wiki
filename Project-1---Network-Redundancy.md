@@ -96,8 +96,7 @@ Test SSH to ensure it works on the hosts before moving on.
 
 In the /etc/ansible/hosts file, append the file to look similar to point Ansible to the right firewalls and right user
 
-```
-[firewalls]
+```[firewalls]
 
 10.0.17.16
 
@@ -119,7 +118,7 @@ To run the playbook, I used the following command:
 ```ansible-playbook -i hosts \&lt;playbook\&gt;.yml --verbose
 ```
 
-## Tools\; Reflections
+## Tools and Reflections
 
 A tool I liked using to write my firewall rules and easily transfer between my local host and Xubuntu host is Atom. This is a text-editor I have used for Splunk search queries and enjoy the ability to integrate my Github into so I can work from anywhere. This made transferring the playbook back and forth with the limited VM resources easy. I installed this on my Xubuntu host and would pull down my sec440 repo.
 
