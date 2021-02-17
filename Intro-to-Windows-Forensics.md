@@ -85,7 +85,7 @@
       - D \&lt;#Index\&gt; . \&lt;Original Extension\&gt;
       - D – deleted
       - C – drive number
-      - # - Number of files in the bin
+      - <Numbers> - Number of files in the bin
     - Metadata in a file called INFO
       - Original file name and path
       - File size
