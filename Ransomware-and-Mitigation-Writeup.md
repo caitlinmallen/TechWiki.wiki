@@ -14,13 +14,13 @@ sudo systemctl enable AppArmor
 
 sudo systemctl start AppArmor
 
-We want to create a profile for the ransomware, which in practice would be hard with file names always changing, but in this case, we know it&#39;s a static file path that the ransomware is dropped into with a static name.
+We want to create a profile for the ransomware, which in practice would be hard with file names always changing, but in this case, we know its a static file path that the ransomware is dropped into with a static name.
 
-We&#39;re going to execute in the command prompt: aa-genproof /home/champuser/Desktop/Ransomware/ransom.py
+We are going to execute in the command prompt: aa-genproof /home/champuser/Desktop/Ransomware/ransom.py
 
 After this, you actually need to execute the Python script in another terminal. This can be pretty daunting, but AppArmor will use this information to determine what to do.
 
-You&#39;ll be prompted with the ability to press S to scan for events which will determine what to do, or Finish. In this case, you&#39;d want to choose _deny_ by typing D. However, I accidentally denied the creation of the ransom note with Libre Office instead of the executable by typing too fast which I was not able to figure out how to reverse.
+You will be prompted with the ability to press S to scan for events which will determine what to do, or Finish. In this case, you&#39;d want to choose _deny_ by typing D. However, I accidentally denied the creation of the ransom note with Libre Office instead of the executable by typing too fast which I was not able to figure out how to reverse.
 
 Data Encrypted for Impact is another MITRE technique; however, it only recommends data backups. The recommendation for these backups is to store them off system to prevent adversary access. To accomplish this, pCloud was used as Cloud backup solution for targeted files of interest. In the case of a ransomware attack, preventing client data and organization data from being accessed or manipulated is of upmost importance. It is easy to redeploy systems with their current configurations, but client data being destroyed is not only detrimental for those who own that data, but for the company&#39;s reputation. Preventing a PR nightmare is why a cloud storage solution was chosen.
 
@@ -35,3 +35,8 @@ The _ransom.py_ code accepts a target directory to be encrypted. This location w
 With both the encrypted symmetric key and the private key, the _decrypt.py_ code can be used to decrypt the encrypted data. This code works reversing the functions in the code of _ransom.py_. The private key location is also hardcoded into this code, again for testing purposes and as it is only a proof-of-concept. The encrypted symmetric key file has to be passed on the command line with the code. The private key is first used to decrypt the encrypted symmetric key. Once this is done, the decrypted symmetric key is then used to decrypt the files and restore the original content.
 
 The code could be more user friendly, accepting user input either on the command line or as the code runs, making the code more flexible. However, as this is only proof of concept and for testing, we did not find it neccesary to do this.
+
+#Reflection - Caitlin
+Overall, I found it really interesting to learn about built-in Linux mitigations. When we chose to target a Linux host, I was actually concerned since I wasn’t sure other than backing up what could be done. Python could be used on both Windows and Linux, and it would be easy to just disable Python, but this is also something I did not want to do. Disabling Python can impact other software that depends on Python to run, which is not something that would likely be done in an actual working environment. There may have been others who chose to disable Python, but I did not feel that would be the proper mitigation needed as the first line of defense. AppArmor is also built into XUbuntu I learned and is compatible with CentOS according to their documentation. 
+I chose to add backups as well in case my mitigation ended up failing and as a second line of defense. In the case that we cannot afford to pay the ransom, we need a way to protect client data. Trying to research the best free back-up solution was actually the most challenging for me. Many had space limitations which pigeon-holed me into using one host. 
+This overall was actually pretty challenging since I have never from scratch had to figure out a ransomware mitigation and I know that this is far from perfect. I think this made us have a more practical approach that you would find in the actual industry which made this a really good lab and I wish we had more time to research since it was interesting to apply what I have learned from my internship into my coursework.
