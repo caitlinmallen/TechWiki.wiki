@@ -2,4 +2,5 @@ Tech Wiki for SEC-440 Systems Security. This will include links to the repo for 
 [SEC-440 Repository](https://github.com/caitlinmallen/sec440)\
 [Redundancy and Availability](https://github.com/caitlinmallen/TechWiki/wiki/Redundancy-and-Availability)\
 [Network Redundancy Writeup](https://github.com/caitlinmallen/TechWiki/wiki/Project-1---Network-Redundancy)\
-[Web Redundancy Writeup](https://github.com/caitlinmallen/TechWiki/wiki/Web-Redundancy-Write-Up)
+[Web Redundancy Writeup](https://github.com/caitlinmallen/TechWiki/wiki/Web-Redundancy-Write-Up)\
+[Ransomware and Mitigation Writeup](https://github.com/caitlinmallen/TechWiki/wiki/Ransomware-and-Mitigation-Writeup)
