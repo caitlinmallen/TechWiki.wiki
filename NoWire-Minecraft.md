@@ -11,7 +11,7 @@ After that, run this command:\
 -Xms1024M configures to start the server with 1GB of memory, this can be adjusted for the server as needed. In my case, I used 300MB.\
 -Xmx1024 configures the server to use 1GB of memory, this was also adjusted in my case for 300MB but can be adjusted up or down as needed.\
 -jar specifies the server jar file to run.\
--nogui tells the server to not launch a GUI since this is an Ubuntu server.\
+-nogui tells the server to not launch a GUI since this is an Ubuntu server.
 ## Accepting license 
 From the current directory, open eula.txt and change it to equal true to accept the end user license agreement. If done correctly, the file will look like the following:\
 `#By changing the setting below to TRUE you are indicating your agreement to our EULA (https://account.mojang.com/documents/minecraft_eula).
