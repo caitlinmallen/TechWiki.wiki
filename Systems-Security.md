@@ -6,4 +6,5 @@ Tech Wiki for SEC-440 Systems Security. This will include links to the repo for 
 [Web Redundancy Writeup](https://github.com/caitlinmallen/TechWiki/wiki/Web-Redundancy-Write-Up)\
 [Ransomware and Mitigation Writeup](https://github.com/caitlinmallen/TechWiki/wiki/Ransomware-and-Mitigation-Writeup)\
 [Application Redundancy](https://github.com/caitlinmallen/TechWiki/wiki/Application-Redundancy)\
-[NoWire with Minecraft](https://github.com/caitlinmallen/TechWiki/wiki/NoWire-Minecraft)
+[NoWire with Minecraft](https://github.com/caitlinmallen/TechWiki/wiki/NoWire-Minecraft)\
+[Network Privacy](https://github.com/caitlinmallen/TechWiki/wiki/Network-Privacy-Project)
