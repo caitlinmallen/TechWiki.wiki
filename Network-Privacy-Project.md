@@ -15,3 +15,4 @@ In this configuration, it is assumed a domain has been set up and RD Session Hos
 11. In the advanced tab, click settings and then select &quot;use these gateway settings&quot;, enter the IP address of the server and uncheck &quot;Bypass RD gateway server for local addresses&quot;.
 12. On the server, you can also turn off four inbound Windows firewall rules for Remote Desktop port 3389 FOR PUBLIC PROFILE (Remote Desktop – User Mode (TCP-In) and (UDP-In) and Remote Desktop Services – User Mode (TCP-In) and (UDP-In). Click the firewall rule, go to the advanced tab, uncheck the &quot;Public&quot; box and RDP traffic should go over port 443 outside the server and then 3389 inside the server.
 13. On the client, click OK and then connect. You will need to provide credentials before the RDP session is successful.
+![](https://github.com/caitlinmallen/sec440/blob/main/Network_Privacy/networkpriv.png)
