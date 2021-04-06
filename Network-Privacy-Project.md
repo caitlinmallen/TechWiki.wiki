@@ -1,5 +1,5 @@
 # Remote Desktop Gateway
-
+In the world of working remote, having access to an internal server may be important. While VPNs can be an option, sometimes a specific system is needed. We see this at Champlain, where ITS students need to access specific systems in specific labs where work has been saved or certain tools are installed on these systems that require licenses. RDP Gateway is a solution to this issue by allowing for a specific system to be connected to from outside the network. In our demo, we used a Windows Server ISO in VMware on Doug's PC on the Burlington-Winooski border and I used my own PC located in downtown Burlington. This allows me to access resources within Doug's network, or if this was an organization, I could access internal resources behind the firewall. This is a secure way to access services unlike a traditional VPN.\
 In this configuration, it is assumed a domain has been set up and RD Session Host and RD License Server roles have already been installed (they can be installed during RG Gateway installation if needed). Two Windows hosts are needed, one with Server Manager.
 
 1. In Server Manager, in Add roles &amp; Features go to role-based installation and select your server.
