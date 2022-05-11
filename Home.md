@@ -12,5 +12,5 @@ Browse to different sections of the Wiki by using the sidebar or the links below
 [Malware Analysis](https://github.com/caitlinmallen/TechWiki/wiki/Malware-Analysis)\
 [Systems Security](https://github.com/caitlinmallen/TechWiki/wiki/Systems-Security)\
 [Operating System Forensics](https://github.com/caitlinmallen/TechWiki/wiki/Operating-System-Forensics)\
-[Linux Command Cheat Sheet](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet)
+[Linux Command Cheat Sheet](https://github.com/caitlinmallen/TechWiki/wiki/Linux-Command-Cheat-Sheet)\
 [SQL Basics](https://github.com/caitlinmallen/TechWiki/wiki/SQL-Basics)
