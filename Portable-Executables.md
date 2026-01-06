@@ -80,11 +80,11 @@ DLL
 
 Common Windows DLLs (Usermode)
 
-- dll
-- dll
-- dll
-- dll
-- dll
+- (Kernel31.dll)[https://en.wikipedia.org/wiki/Microsoft_Windows_library_files#KERNEL32.DLL]
+- (User32.dll)[https://en.wikipedia.org/wiki/Microsoft_Windows_library_files#USER32.DLL]
+- (System32.dll)[https://www.file.net/process/system32.dll.html]
+- (hal.dll)[https://www.file.net/process/hal.dll.html]
+- (NTDLL.dll)[https://en.wikipedia.org/wiki/Microsoft_Windows_library_files#NTDLL.DLL]
 
 These are present on every machine
 
@@ -149,7 +149,8 @@ These are present on every machine
 
 ## DiE
 
-- Detect it Easy
+- (Detect it Easy)[https://github.com/horsicq/Detect-It-Easy]
+  - File type identification tool 
 
 ## Cryptographic Algorithms
 
@@ -159,4 +160,3 @@ These are present on every machine
   - AES
   - CRC32
   - Blowfish
-  - Whatever
